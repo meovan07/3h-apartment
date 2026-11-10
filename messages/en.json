@@ -165,7 +165,10 @@
     "floor_none": "No preference",
     "floor_1": "Floor 1 — Ground (500K ₫)",
     "floor_2": "Floor 2 — Mid (550K ₫)",
-    "floor_3": "Floors 3–4 — Upper (600K ₫)"
+    "floor_3": "Floors 3–4 — Upper (600K ₫)",
+    "avail_checking": "Checking availability…",
+    "avail_free": "{count, plural, one {# room} other {# rooms}} free for these dates",
+    "avail_full": "Fully booked for these dates. You can still send a request and we will get back to you soon."
   },
   "footer": {
     "copyright": "© 2026 · Đỗ Mậu Biển & Phạm Thị Thanh Hồng · Đà Nẵng"

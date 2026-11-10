@@ -9,6 +9,10 @@ import Pricing from '@/components/Pricing'
 import CityBanner from '@/components/CityBanner'
 import Location from '@/components/Location'
 import Footer from '@/components/Footer'
+import { getPrices } from '@/lib/manager'
+
+// Prices come from 3H Manager; rebuild this page at most once an hour.
+export const revalidate = 3600
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }))
@@ -21,15 +25,16 @@ export default async function Home({
 }) {
   const { locale } = await params
   setRequestLocale(locale)
+  const prices = await getPrices()
 
   return (
     <main>
-      <Hero />
+      <Hero fromPrice={Math.min(...prices)} />
       <Stats />
-      <Rooms />
+      <Rooms prices={prices} />
       <Amenities />
       <Testimonials />
-      <Pricing />
+      <Pricing prices={prices} />
       <CityBanner />
       <Location />
       <Footer />

@@ -106,7 +106,7 @@ function RoomCard({
   )
 }
 
-export default function Rooms() {
+export default function Rooms({ prices }: { prices?: number[] }) {
   const t = useTranslations('rooms')
 
   const roomTranslations: Record<number, RoomTranslations> = {
@@ -134,7 +134,7 @@ export default function Rooms() {
 
         {/* 3-column equal room grid */}
         <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
-          {rooms.map((room, i) => (
+          {rooms.map((r, i) => ({ ...r, priceVND: prices?.[i] ?? r.priceVND })).map((room, i) => (
             <RoomCard
               key={room.id}
               room={room}

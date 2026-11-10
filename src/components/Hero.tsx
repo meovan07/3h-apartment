@@ -18,7 +18,7 @@ const slides = [
 
 const ease = [0.22, 1, 0.36, 1] as const
 
-export default function Hero() {
+export default function Hero({ fromPrice = 500_000 }: { fromPrice?: number }) {
   const t = useTranslations('hero')
   const [active, setActive] = useState(0)
   const timerRef   = useRef<ReturnType<typeof setInterval> | null>(null)
@@ -164,7 +164,7 @@ export default function Hero() {
               <div>
                 <p className="text-[9px] tracking-[2px] uppercase text-muted mb-1">{t('from_label')}</p>
                 <p className="font-serif text-xl font-normal text-ink leading-none">
-                  ₫500k<span className="text-muted text-[11px] font-sans ml-0.5">{t('per_night_short')}</span>
+                  ₫{Math.round(fromPrice / 1000)}k<span className="text-muted text-[11px] font-sans ml-0.5">{t('per_night_short')}</span>
                 </p>
               </div>
               <span className="w-px h-8 bg-ink/10" />

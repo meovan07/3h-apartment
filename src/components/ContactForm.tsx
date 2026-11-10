@@ -1,9 +1,10 @@
 'use client'
 
-import { useState, useTransition } from 'react'
+import { useEffect, useState, useTransition } from 'react'
 import { Send, CheckCircle, AlertCircle, ChevronDown } from 'lucide-react'
 import { useTranslations } from 'next-intl'
 import { submitContactForm } from '@/app/actions/contact'
+import { MANAGER_URL, type Availability } from '@/lib/manager'
 
 type Status = 'idle' | 'loading' | 'success' | 'error'
 
@@ -18,7 +19,27 @@ export default function ContactForm() {
     checkOut: '',
     floor: '',
     message: '',
+    website: '',
   })
+  const [avail, setAvail] = useState<'checking' | Availability | null>(null)
+
+  // As soon as both dates are picked, ask 3H Manager how many rooms are free.
+  useEffect(() => {
+    const { checkIn, checkOut } = form
+    if (!checkIn || !checkOut || checkOut <= checkIn) {
+      setAvail(null)
+      return
+    }
+    const ctrl = new AbortController()
+    setAvail('checking')
+    fetch(`${MANAGER_URL}/api/public/availability?from=${checkIn}&to=${checkOut}`, { signal: ctrl.signal })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d: Availability | null) => setAvail(d))
+      .catch(() => {
+        if (!ctrl.signal.aborted) setAvail(null)
+      })
+    return () => ctrl.abort()
+  }, [form.checkIn, form.checkOut])
 
   const floorOptions = [t('floor_none'), t('floor_1'), t('floor_2'), t('floor_3')]
 
@@ -34,7 +55,7 @@ export default function ContactForm() {
       const result = await submitContactForm(form)
       if (result.ok) {
         setStatus('success')
-        setForm({ name: '', phone: '', checkIn: '', checkOut: '', floor: '', message: '' })
+        setForm({ name: '', phone: '', checkIn: '', checkOut: '', floor: '', message: '', website: '' })
       } else {
         setStatus('error')
       }
@@ -101,6 +122,24 @@ export default function ContactForm() {
           />
         </div>
       </div>
+
+      {avail && (
+        <p aria-live="polite" className={`-mt-2 text-[11px] ${avail !== 'checking' && avail.free === 0 ? 'text-red-700' : 'text-muted'}`}>
+          {avail === 'checking' ? t('avail_checking') : avail.free > 0 ? t('avail_free', { count: avail.free }) : t('avail_full')}
+        </p>
+      )}
+
+      {/* Honeypot: hidden from people, often filled by bots. */}
+      <input
+        type="text"
+        name="website"
+        tabIndex={-1}
+        autoComplete="off"
+        aria-hidden="true"
+        value={form.website}
+        onChange={set('website')}
+        style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, opacity: 0 }}
+      />
 
       <div>
         <label className={labelClass}>{t('floor')}</label>

@@ -165,7 +165,10 @@
     "floor_none": "Không ưu tiên",
     "floor_1": "Tầng 1 — Trệt (500K ₫)",
     "floor_2": "Tầng 2 — Giữa (550K ₫)",
-    "floor_3": "Tầng 3–4 — Cao (600K ₫)"
+    "floor_3": "Tầng 3–4 — Cao (600K ₫)",
+    "avail_checking": "Đang kiểm tra phòng trống…",
+    "avail_free": "Còn {count} phòng trống cho các ngày này",
+    "avail_full": "Các ngày này đã kín phòng. Bạn vẫn có thể gửi yêu cầu, chúng tôi sẽ báo lại sớm."
   },
   "footer": {
     "copyright": "© 2026 · Đỗ Mậu Biển & Phạm Thị Thanh Hồng · Đà Nẵng"
