@@ -141,7 +141,7 @@ export default async function Image({ params }: { params: { locale: string } }) 
                 fontWeight: 500,
               }}
             >
-              3hapartment.vn
+              3hapartment.com
             </div>
           </div>
         </div>

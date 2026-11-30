@@ -22,7 +22,7 @@ const jakarta = Playfair_Display({
   style: ['normal', 'italic'],
 })
 
-const BASE = 'https://3hapartment.vn'
+const BASE = 'https://www.3hapartment.com'
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }))
