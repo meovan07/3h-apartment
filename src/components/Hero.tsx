@@ -5,6 +5,7 @@ import Image from 'next/image'
 import { motion } from 'framer-motion'
 import { MapPin, ArrowRight } from 'lucide-react'
 import { useTranslations } from 'next-intl'
+import { rooms } from '@/lib/data'
 
 const BLUR_URL =
   'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/wAARCAAIAAoDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABgUE/8QAIBAAAgIBBQEBAAAAAAAAAAAAAQIDBAUSITFBUf/EABUBAQEAAAAAAAAAAAAAAAAAAAED/8QAGBEAAgMAAAAAAAAAAAAAAAAAARFBYf/aAAwDAQACEQMRAD8AjVLRWqHtlJpWuvFPxJC7jj1H0JrNiySyREMY0jkdnXpAB5u0TdDfJJJJJP/Z'
@@ -18,7 +19,8 @@ const slides = [
 
 const ease = [0.22, 1, 0.36, 1] as const
 
-export default function Hero({ fromPrice = 500_000 }: { fromPrice?: number }) {
+export default function Hero() {
+  const fromPrice = Math.min(...rooms.map((r) => r.monthlyVND))
   const t = useTranslations('hero')
   const [active, setActive] = useState(0)
   const timerRef   = useRef<ReturnType<typeof setInterval> | null>(null)
@@ -164,7 +166,7 @@ export default function Hero({ fromPrice = 500_000 }: { fromPrice?: number }) {
               <div>
                 <p className="text-[9px] tracking-[2px] uppercase text-muted mb-1">{t('from_label')}</p>
                 <p className="font-serif text-xl font-normal text-ink leading-none">
-                  ₫{Math.round(fromPrice / 1000)}k<span className="text-muted text-[11px] font-sans ml-0.5">{t('per_night_short')}</span>
+                  {(fromPrice / 1_000_000).toLocaleString('vi-VN')}tr<span className="text-muted text-[11px] font-sans ml-0.5">{t('per_month_short')}</span>
                 </p>
               </div>
               <span className="w-px h-8 bg-ink/10" />

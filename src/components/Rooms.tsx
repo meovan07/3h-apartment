@@ -61,7 +61,6 @@ function RoomCard({
             </span>
             <span className="text-[11px] text-muted">{t('per_month')}</span>
           </div>
-          <p className="mt-1.5 text-[11px] text-muted">{t('or_from', { price: formatVND(room.priceVND) })}</p>
         </div>
 
         {/* Name + specs */}
@@ -107,7 +106,7 @@ function RoomCard({
   )
 }
 
-export default function Rooms({ prices }: { prices?: number[] }) {
+export default function Rooms() {
   const t = useTranslations('rooms')
 
   const roomTranslations: Record<number, RoomTranslations> = {
@@ -135,7 +134,7 @@ export default function Rooms({ prices }: { prices?: number[] }) {
 
         {/* 3-column equal room grid */}
         <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
-          {rooms.map((r, i) => ({ ...r, priceVND: prices?.[i] ?? r.priceVND })).map((room, i) => (
+          {rooms.map((room, i) => (
             <RoomCard
               key={room.id}
               room={room}

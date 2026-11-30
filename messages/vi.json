@@ -5,72 +5,37 @@
     "pricing": "Giá thuê",
     "location": "Vị trí",
     "contact": "Liên hệ",
-    "book": "Đặt phòng",
+    "book": "Thuê ngay",
     "gallery": "Hình ảnh"
   },
   "hero": {
     "eyebrow": "Cách biển Mỹ Khê 1 km",
     "headline": "Nơi nghỉ ngơi bên",
     "headlineAccent": "biển cả.",
-    "body": "Sống thoải mái ven biển, chỉ cách biển Mỹ Khê 1 km. Tòa nhà gia đình với 13 căn hộ đầy đủ nội thất: 1 căn gia đình 2 phòng ngủ ở tầng 1 và 12 căn 1 phòng ngủ 27 m² từ tầng 2 đến tầng 4. Phù hợp cho cặp đôi, gia đình nhỏ, digital nomad và khách ở dài hạn.",
+    "body": "Sống thoải mái ven biển, chỉ cách biển Mỹ Khê 1 km. Tòa nhà gia đình với 13 căn hộ đầy đủ nội thất cho thuê theo tháng: 1 căn gia đình 2 phòng ngủ ở tầng 1 và 12 căn 1 phòng ngủ 27 m² từ tầng 2 đến tầng 4. Phù hợp cho cặp đôi, gia đình nhỏ, người đi làm và chuyên gia nước ngoài ở dài hạn.",
     "slogan": "Hân Hoan · Hòa Nhịp · Hướng Biển",
     "cta_rooms": "Xem tất cả phòng",
     "cta_contact": "Liên hệ",
-    "from_label": "Từ",
-    "per_night_short": "/đêm",
+    "from_label": "Giá thuê từ",
     "studios_label": "Căn hộ",
-    "beach_label": "Biển"
+    "beach_label": "Biển",
+    "per_month_short": "/tháng"
   },
   "stats": {
-    "units_value": "4.9 ★",
-    "units_label": "Đánh giá khách",
-    "size_value": "Miễn phí",
-    "size_label": "WiFi & tiện ích",
-    "dist_value": "24/7",
-    "dist_label": "Tự nhận phòng",
+    "units_value": "Đầy đủ",
+    "units_label": "Nội thất, dọn vào ở ngay",
+    "size_value": "Hằng tuần",
+    "size_label": "Dọn phòng",
+    "dist_value": "Dài hạn",
+    "dist_label": "Thuê theo tháng",
     "rating_value": "< 1h",
-    "rating_label": "Phản hồi của host"
-  },
-  "booking": {
-    "checkin": "Nhận phòng",
-    "checkout": "Trả phòng",
-    "guests": "Khách",
-    "cta": "Kiểm tra phòng trống"
-  },
-  "testimonials": {
-    "eyebrow": "Đánh giá khách",
-    "title": "Khách hàng",
-    "titleAccent": "nói gì.",
-    "reviews": [
-      {
-        "quote": "Vị trí cực kỳ thuận tiện — đi bộ 5 phút ra biển Mỹ Khê. Phòng sạch sẽ, yên tĩnh và đầy đủ tiện nghi cho cả tuần.",
-        "author": "Sarah T.",
-        "country": "Úc",
-        "date": "Tháng 3, 2025",
-        "source": "airbnb"
-      },
-      {
-        "quote": "Giá rất hợp lý, chủ nhà phản hồi siêu nhanh. Phòng hiện đại, WiFi ổn định, sân thượng là điểm cộng tuyệt vời.",
-        "author": "Marc D.",
-        "country": "Pháp",
-        "date": "Tháng 2, 2025",
-        "source": "google"
-      },
-      {
-        "quote": "Lưu trú cả tháng để làm việc từ xa. Kết nối internet ổn định, bếp tiện dụng, khu phố yên bình và an toàn.",
-        "author": "James K.",
-        "country": "Anh",
-        "date": "Tháng 1, 2025",
-        "source": "booking"
-      }
-    ]
+    "rating_label": "Phản hồi của chủ nhà"
   },
   "rooms": {
     "eyebrow": "Không gian của chúng tôi",
     "title": "Căn hộ &",
     "titleAccent": "không gian",
-    "book_now": "Đặt ngay",
-    "per_night": "/ đêm",
+    "book_now": "Thuê ngay",
     "guests": "khách",
     "guests_count": "{count} khách",
     "units": "Phòng",
@@ -111,8 +76,7 @@
     ],
     "rooftop_price": "Miễn phí",
     "rooftop_subtitle": "Dành cho tất cả khách lưu trú",
-    "per_month": "/ tháng",
-    "or_from": "hoặc từ {price} / đêm"
+    "per_month": "/ tháng"
   },
   "amenities": {
     "eyebrow": "Tiện ích",
@@ -160,8 +124,7 @@
     "title": "Giá rõ ràng,",
     "titleAccent": "minh bạch.",
     "popular": "Phổ biến nhất",
-    "per_night": "/ đêm",
-    "cta": "Đặt ngay",
+    "cta": "Thuê ngay",
     "note": "Giá thuê theo tháng cho mỗi căn, đầy đủ nội thất · Điện 4.000 ₫/kWh · Nước 150.000 ₫/người/tháng · Phí dịch vụ 200.000 ₫/căn/tháng (gồm dọn phòng 1 lần/tuần) · Không nhận thú cưng",
     "tier1_label": "Căn gia đình",
     "tier1_floor": "Tầng 1",
@@ -190,15 +153,14 @@
       "Bếp mini",
       "Tầng cao, view thoáng"
     ],
-    "per_month": "/ tháng",
-    "or_from": "Ở ngắn ngày từ {price} / đêm"
+    "per_month": "/ tháng"
   },
   "citybanner": {
     "eyebrow": "Đà Nẵng · Việt Nam",
     "title": "Thức dậy cùng",
     "titleAccent": "gió biển.",
     "body": "Chỉ 1 km đến bãi biển Mỹ Khê — một trong những bờ biển đẹp nhất châu Á. Ánh nắng, mặt biển và phố thị Đà Nẵng, tất cả trong tầm tay.",
-    "cta": "Đặt phòng ngay"
+    "cta": "Liên hệ thuê"
   },
   "location": {
     "eyebrow": "Tìm chúng tôi",
@@ -209,15 +171,14 @@
     "phone": "+84 xxx xxx xxx",
     "facebook": "fb.com/3Hapartment",
     "address_short": "K63/1 Chế Lan Viên, Mỹ An, Ngũ Hành Sơn, Đà Nẵng",
-    "form_eyebrow": "Gửi yêu cầu đặt phòng"
+    "form_eyebrow": "Gửi yêu cầu thuê căn hộ"
   },
   "form": {
     "name": "Họ và tên",
     "name_placeholder": "Nguyễn Văn A",
     "phone": "Điện thoại / Zalo",
     "phone_placeholder": "+84 xxx xxx xxx",
-    "checkin": "Nhận phòng",
-    "checkout": "Trả phòng",
+    "checkin": "Ngày dự kiến dọn vào",
     "floor": "Tầng ưu tiên",
     "message": "Lời nhắn",
     "message_placeholder": "Câu hỏi hoặc yêu cầu đặc biệt…",
@@ -231,8 +192,15 @@
     "floor_2": "Tầng 2 — Căn 1 phòng ngủ",
     "floor_3": "Tầng 3–4 — Căn 1 phòng ngủ",
     "avail_checking": "Đang kiểm tra phòng trống…",
-    "avail_free": "Còn {count} phòng trống cho các ngày này",
-    "avail_full": "Các ngày này đã kín phòng. Bạn vẫn có thể gửi yêu cầu, chúng tôi sẽ báo lại sớm."
+    "avail_free": "Còn {count} căn trống từ ngày này",
+    "avail_full": "Hiện đã kín căn từ ngày này. Bạn vẫn có thể gửi yêu cầu, chúng tôi sẽ báo lại khi có căn trống.",
+    "duration": "Thời gian thuê",
+    "duration_options": [
+      "3 tháng",
+      "6 tháng",
+      "12 tháng",
+      "Trên 12 tháng"
+    ]
   },
   "footer": {
     "copyright": "© 2026 · Đỗ Mậu Biển & Phạm Thị Thanh Hồng · Đà Nẵng"
@@ -254,7 +222,6 @@
     "bedroom_glass": "Cửa kính lớn ra ban công",
     "kitchenette": "Bếp mini riêng trong mỗi căn",
     "bedroom_wardrobe": "Tủ áo và góc làm việc",
-    "bedroom_curtains": "Rèm voan, nhiều ánh sáng",
-    "note": "Ảnh chụp thực tế tại căn hộ, đã chỉnh sáng và màu."
+    "bedroom_curtains": "Rèm voan, nhiều ánh sáng"
   }
 }

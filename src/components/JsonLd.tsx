@@ -21,7 +21,7 @@ export default function JsonLd({ locale }: { locale: string }) {
       latitude: 16.040982,
       longitude: 108.24667,
     },
-    priceRange: '500.000 – 600.000 VND',
+    priceRange: '12.500.000 – 26.000.000 VND / tháng',
     currenciesAccepted: 'VND',
     paymentAccepted: 'Cash, Bank Transfer',
     amenityFeature: [

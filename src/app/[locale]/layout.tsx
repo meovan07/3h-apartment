@@ -64,15 +64,15 @@ export async function generateMetadata({
         ? '3H Apartment Đà Nẵng — Studio ven biển Mỹ Khê'
         : '3H Apartment Da Nang — Studios Near My Khe Beach',
       description: isVi
-        ? 'Studio riêng tư từ 500.000 ₫/đêm. Cách biển Mỹ Khê 1 km, tiện nghi đầy đủ, gia đình quản lý.'
-        : 'Private studios from 500,000 VND/night. 1 km from My Khe Beach, fully equipped, family-run.',
+        ? 'Căn hộ cho thuê theo tháng từ 12,5 triệu ₫. Cách biển Mỹ Khê 1 km, đầy đủ nội thất, gia đình quản lý.'
+        : 'Furnished apartments for monthly rent from 12.5M VND. 1 km from My Khe Beach, family-run.',
     },
     twitter: {
       card: 'summary_large_image',
       title: isVi ? '3H Apartment Đà Nẵng' : '3H Apartment Da Nang',
       description: isVi
-        ? 'Studio riêng tư từ 500.000 ₫/đêm. Cách biển Mỹ Khê 1 km.'
-        : 'Private studios from 500,000 VND/night. 1 km from My Khe Beach.',
+        ? 'Căn hộ cho thuê theo tháng từ 12,5 triệu ₫. Cách biển Mỹ Khê 1 km.'
+        : 'Monthly-rent apartments from 12.5M VND. 1 km from My Khe Beach.',
     },
     robots: { index: true, follow: true },
   }

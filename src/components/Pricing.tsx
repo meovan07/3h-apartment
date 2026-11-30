@@ -6,7 +6,7 @@ import { pricingTiers } from '@/lib/data'
 import { formatVND } from '@/lib/utils'
 import { useTranslations } from 'next-intl'
 
-export default function Pricing({ prices }: { prices?: number[] }) {
+export default function Pricing() {
   const t = useTranslations('pricing')
 
   const tierTranslations = {
@@ -36,7 +36,7 @@ export default function Pricing({ prices }: { prices?: number[] }) {
         </motion.div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 border border-ink/12 rounded-2xl overflow-hidden">
-          {pricingTiers.map((p, i) => ({ ...p, priceVND: prices?.[i] ?? p.priceVND })).map((tier, i) => {
+          {pricingTiers.map((tier, i) => {
             const { label, floor, units, features } = tierTranslations[tier.id as 1 | 2 | 3]
 
             return (
@@ -75,7 +75,6 @@ export default function Pricing({ prices }: { prices?: number[] }) {
                     {formatVND(tier.monthlyVND)}
                   </span>
                   <span className="text-[12px] ml-1.5 text-muted">{t('per_month')}</span>
-                  <p className="mt-2 text-[12px] text-muted">{t('or_from', { price: formatVND(tier.priceVND) })}</p>
                 </div>
 
                 <ul className="flex flex-col gap-2.5 mb-7 flex-1">

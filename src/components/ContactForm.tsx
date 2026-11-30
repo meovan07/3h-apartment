@@ -8,6 +8,15 @@ import { MANAGER_URL, type Availability } from '@/lib/manager'
 
 type Status = 'idle' | 'loading' | 'success' | 'error'
 
+/** The lease end date (YYYY-MM-DD) for a move-in date and a number of months. */
+function endDate(start: string, months: number): string {
+  if (!start) return ''
+  const d = new Date(`${start}T00:00:00Z`)
+  if (Number.isNaN(d.getTime())) return ''
+  d.setUTCMonth(d.getUTCMonth() + months)
+  return d.toISOString().slice(0, 10)
+}
+
 export default function ContactForm() {
   const t = useTranslations('form')
   const [status, setStatus] = useState<Status>('idle')
@@ -16,17 +25,21 @@ export default function ContactForm() {
     name: '',
     phone: '',
     checkIn: '',
-    checkOut: '',
+    months: '6',
     floor: '',
     message: '',
     website: '',
   })
   const [avail, setAvail] = useState<'checking' | Availability | null>(null)
 
-  // As soon as both dates are picked, ask 3H Manager how many rooms are free.
+  const durations = t.raw('duration_options') as string[]
+  const monthValues = ['3', '6', '12', '24']
+  const checkOut = endDate(form.checkIn, Number(form.months))
+
+  // As soon as a move-in date is picked, ask 3H Manager how many apartments are free for the lease.
   useEffect(() => {
-    const { checkIn, checkOut } = form
-    if (!checkIn || !checkOut || checkOut <= checkIn) {
+    const { checkIn } = form
+    if (!checkIn || !checkOut) {
       setAvail(null)
       return
     }
@@ -39,7 +52,7 @@ export default function ContactForm() {
         if (!ctrl.signal.aborted) setAvail(null)
       })
     return () => ctrl.abort()
-  }, [form.checkIn, form.checkOut])
+  }, [form.checkIn, checkOut])
 
   const floorOptions = [t('floor_none'), t('floor_1'), t('floor_2'), t('floor_3')]
 
@@ -52,10 +65,16 @@ export default function ContactForm() {
     e.preventDefault()
     setStatus('loading')
     startTransition(async () => {
-      const result = await submitContactForm(form)
+      const { months, ...rest } = form
+      const lease = durations[monthValues.indexOf(months)] ?? `${months}`
+      const result = await submitContactForm({
+        ...rest,
+        checkOut,
+        message: `[${t('duration')}: ${lease}]${rest.message ? `\n${rest.message}` : ''}`,
+      })
       if (result.ok) {
         setStatus('success')
-        setForm({ name: '', phone: '', checkIn: '', checkOut: '', floor: '', message: '', website: '' })
+        setForm({ name: '', phone: '', checkIn: '', months: '6', floor: '', message: '', website: '' })
       } else {
         setStatus('error')
       }
@@ -111,15 +130,16 @@ export default function ContactForm() {
         </div>
         <div>
           <label className={labelClass}>
-            {t('checkout')} {t('required')}
+            {t('duration')} {t('required')}
           </label>
-          <input
-            required
-            type="date"
-            value={form.checkOut}
-            onChange={set('checkOut')}
-            className={inputClass}
-          />
+          <div className="relative">
+            <select value={form.months} onChange={set('months')} className={`${inputClass} appearance-none pr-7 cursor-pointer`}>
+              {monthValues.map((v, i) => (
+                <option key={v} value={v}>{durations[i]}</option>
+              ))}
+            </select>
+            <ChevronDown size={13} strokeWidth={1.25} className="absolute right-1 top-1/2 -translate-y-1/2 text-muted pointer-events-none" />
+          </div>
         </div>
       </div>
 

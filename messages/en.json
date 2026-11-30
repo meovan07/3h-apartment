@@ -5,72 +5,37 @@
     "pricing": "Pricing",
     "location": "Location",
     "contact": "Contact",
-    "book": "Book now",
+    "book": "Rent now",
     "gallery": "Photos"
   },
   "hero": {
     "eyebrow": "1 km from My Khe Beach",
     "headline": "A place to rest by the",
     "headlineAccent": "ocean.",
-    "body": "Comfortable coastal living just 1 km from Mỹ Khê Beach. Our family-run building has 13 fully furnished apartments: one 2-bedroom family unit on the ground floor and twelve 27 m² one-bedroom apartments on floors 2–4. Ideal for couples, small families, digital nomads and long-stay guests.",
+    "body": "Comfortable coastal living just 1 km from Mỹ Khê Beach. Our family-run building has 13 fully furnished apartments for monthly rent: one 2-bedroom family unit on the ground floor and twelve 27 m² one-bedroom apartments on floors 2–4. Ideal for couples, small families, professionals and expats staying long term.",
     "slogan": "Home · Haven · Horizon",
     "cta_rooms": "View all rooms",
     "cta_contact": "Contact us",
-    "from_label": "From",
-    "per_night_short": "/night",
+    "from_label": "Rent from",
     "studios_label": "Apartments",
-    "beach_label": "Beach"
+    "beach_label": "Beach",
+    "per_month_short": "/mo"
   },
   "stats": {
-    "units_value": "4.9 ★",
-    "units_label": "Guest rating",
-    "size_value": "Free",
-    "size_label": "WiFi & utilities",
-    "dist_value": "24/7",
-    "dist_label": "Self check-in",
+    "units_value": "Fully",
+    "units_label": "Furnished, move in ready",
+    "size_value": "Weekly",
+    "size_label": "Cleaning",
+    "dist_value": "Long stay",
+    "dist_label": "Monthly leases",
     "rating_value": "< 1h",
-    "rating_label": "Host response"
-  },
-  "booking": {
-    "checkin": "Check-in",
-    "checkout": "Check-out",
-    "guests": "Guests",
-    "cta": "Check Availability"
-  },
-  "testimonials": {
-    "eyebrow": "Guest Reviews",
-    "title": "What our",
-    "titleAccent": "guests say.",
-    "reviews": [
-      {
-        "quote": "Perfect location — just 5 minutes on foot to Mỹ Khê beach. The studio was spotless, quiet, and had everything we needed for the full week.",
-        "author": "Sarah T.",
-        "country": "Australia",
-        "date": "March 2025",
-        "source": "airbnb"
-      },
-      {
-        "quote": "Great value and an incredibly responsive host. Modern room, rock-solid WiFi, and the rooftop terrace is a lovely bonus at the end of the day.",
-        "author": "Marc D.",
-        "country": "France",
-        "date": "February 2025",
-        "source": "google"
-      },
-      {
-        "quote": "Stayed a full month working remotely. Reliable internet, a practical kitchenette, and the neighbourhood feels safe and local.",
-        "author": "James K.",
-        "country": "United Kingdom",
-        "date": "January 2025",
-        "source": "booking"
-      }
-    ]
+    "rating_label": "Owner response"
   },
   "rooms": {
     "eyebrow": "Our spaces",
     "title": "Apartments &",
     "titleAccent": "spaces",
-    "book_now": "Book now",
-    "per_night": "/ night",
+    "book_now": "Rent now",
     "guests": "guests",
     "guests_count": "{count} guests",
     "units": "Units",
@@ -111,8 +76,7 @@
     ],
     "rooftop_price": "Complimentary",
     "rooftop_subtitle": "Available to all guests",
-    "per_month": "/ month",
-    "or_from": "or from {price} / night"
+    "per_month": "/ month"
   },
   "amenities": {
     "eyebrow": "Facilities",
@@ -160,8 +124,7 @@
     "title": "Simple, transparent",
     "titleAccent": "pricing.",
     "popular": "Most popular",
-    "per_night": "/ night",
-    "cta": "Book now",
+    "cta": "Rent now",
     "note": "Monthly rent per apartment, fully furnished · Electricity 4,000 ₫/kWh · Water 150,000 ₫/person/month · Service fee 200,000 ₫/apartment/month (includes weekly cleaning) · No pets",
     "tier1_label": "Family apartment",
     "tier1_floor": "Floor 1",
@@ -190,15 +153,14 @@
       "Kitchenette",
       "Higher floor, open views"
     ],
-    "per_month": "/ month",
-    "or_from": "Short stays from {price} / night"
+    "per_month": "/ month"
   },
   "citybanner": {
     "eyebrow": "Đà Nẵng · Vietnam",
     "title": "Wake up to",
     "titleAccent": "ocean air.",
     "body": "Just 1 km from Mỹ Khê Beach — one of Asia's most celebrated coastal destinations. The sun, the sea, and the city skyline, all within reach.",
-    "cta": "Book your stay"
+    "cta": "Enquire now"
   },
   "location": {
     "eyebrow": "Find us",
@@ -209,15 +171,14 @@
     "phone": "+84 xxx xxx xxx",
     "facebook": "fb.com/3Hapartment",
     "address_short": "K63/1 Chế Lan Viên, Mỹ An, Ngũ Hành Sơn, Đà Nẵng",
-    "form_eyebrow": "Send a booking enquiry"
+    "form_eyebrow": "Send a rental enquiry"
   },
   "form": {
     "name": "Full name",
     "name_placeholder": "Nguyễn Văn A",
     "phone": "Phone / Zalo",
     "phone_placeholder": "+84 xxx xxx xxx",
-    "checkin": "Check-in",
-    "checkout": "Check-out",
+    "checkin": "Preferred move-in date",
     "floor": "Preferred floor",
     "message": "Message",
     "message_placeholder": "Any questions or special requests…",
@@ -231,8 +192,15 @@
     "floor_2": "Floor 2 — One-bedroom",
     "floor_3": "Floors 3–4 — One-bedroom",
     "avail_checking": "Checking availability…",
-    "avail_free": "{count, plural, one {# room} other {# rooms}} free for these dates",
-    "avail_full": "Fully booked for these dates. You can still send a request and we will get back to you soon."
+    "avail_free": "{count, plural, one {# apartment} other {# apartments}} free from this date",
+    "avail_full": "Fully let from this date. You can still send a request and we will tell you when one frees up.",
+    "duration": "Lease length",
+    "duration_options": [
+      "3 months",
+      "6 months",
+      "12 months",
+      "Over 12 months"
+    ]
   },
   "footer": {
     "copyright": "© 2026 · Đỗ Mậu Biển & Phạm Thị Thanh Hồng · Đà Nẵng"
@@ -254,7 +222,6 @@
     "bedroom_glass": "Large glass doors to the balcony",
     "kitchenette": "Private kitchenette in every unit",
     "bedroom_wardrobe": "Wardrobe and work corner",
-    "bedroom_curtains": "Sheer curtains, plenty of light",
-    "note": "Real photos of the apartments, with light and colour edited."
+    "bedroom_curtains": "Sheer curtains, plenty of light"
   }
 }

@@ -1,6 +1,5 @@
 export interface Room {
   id: number
-  priceVND: number
   monthlyVND: number
   size: number
   maxGuests: number
@@ -10,7 +9,6 @@ export interface Room {
 export const rooms: Room[] = [
   {
     id: 1,
-    priceVND: 500_000,
     monthlyVND: 26_000_000,
     size: 54,
     maxGuests: 4,
@@ -18,7 +16,6 @@ export const rooms: Room[] = [
   },
   {
     id: 2,
-    priceVND: 550_000,
     monthlyVND: 12_500_000,
     size: 27,
     maxGuests: 2,
@@ -26,7 +23,6 @@ export const rooms: Room[] = [
   },
   {
     id: 3,
-    priceVND: 600_000,
     monthlyVND: 13_000_000,
     size: 27,
     maxGuests: 2,
@@ -48,15 +44,14 @@ export const amenityIcons = [
 
 export interface PricingTier {
   id: number
-  priceVND: number
   monthlyVND: number
   hot?: boolean
 }
 
 export const pricingTiers: PricingTier[] = [
-  { id: 1, priceVND: 500_000, monthlyVND: 26_000_000 },
-  { id: 2, priceVND: 550_000, monthlyVND: 12_500_000, hot: true },
-  { id: 3, priceVND: 600_000, monthlyVND: 13_000_000 },
+  { id: 1, monthlyVND: 26_000_000 },
+  { id: 2, monthlyVND: 12_500_000, hot: true },
+  { id: 3, monthlyVND: 13_000_000 },
 ]
 
 export interface Distance {

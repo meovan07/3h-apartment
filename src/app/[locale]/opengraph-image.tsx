@@ -126,7 +126,7 @@ export default async function Image({ params }: { params: { locale: string } }) 
                 fontWeight: 600,
               }}
             >
-              {isVi ? 'Từ 500.000 ₫ / đêm' : 'From 500,000 VND / night'}
+              {isVi ? 'Thuê từ 12,5 triệu ₫ / tháng' : 'Monthly rent from 12.5M VND'}
             </div>
             <div
               style={{
