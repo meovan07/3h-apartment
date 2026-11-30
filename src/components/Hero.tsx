@@ -10,10 +10,10 @@ const BLUR_URL =
   'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/wAARCAAIAAoDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABgUE/8QAIBAAAgIBBQEBAAAAAAAAAAAAAQIDBAUSITFBUf/EABUBAQEAAAAAAAAAAAAAAAAAAAED/8QAGBEAAgMAAAAAAAAAAAAAAAAAARFBYf/aAAwDAQACEQMRAD8AjVLRWqHtlJpWuvFPxJC7jj1H0JrNiySyREMY0jkdnXpAB5u0TdDfJJJJJP/Z'
 
 const slides = [
-  { src: 'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1400&q=85', alt: 'Studio interior' },
-  { src: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1400&q=85', alt: 'Living space' },
-  { src: 'https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1400&q=85', alt: 'Kitchenette' },
-  { src: 'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=1400&q=85', alt: 'Bathroom' },
+  { src: '/images/phong-ngu-ban-cong.jpg', alt: 'Phòng ngủ nhìn ra ban công' },
+  { src: '/images/bep-phong-an-101.jpg', alt: 'Bếp và bàn ăn căn gia đình 101' },
+  { src: '/images/phong-ngu-tu-ao.jpg', alt: 'Phòng ngủ với tủ áo và bàn làm việc' },
+  { src: '/images/bep-mini.jpg', alt: 'Bếp mini trong căn 1 phòng ngủ' },
 ]
 
 const ease = [0.22, 1, 0.36, 1] as const

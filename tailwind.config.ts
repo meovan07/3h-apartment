@@ -9,13 +9,13 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        ink:       '#053f43',  // deep teal-dark — primary text & dark sections
-        cream:     '#FFFFFF',  // pure white
-        muted:     '#4a7c74',  // mid teal-gray for secondary text
-        gold:      '#02ab82',  // bright teal-green — CTA, icons, accents
-        'gold-lt': '#d4f0e8',  // light teal tint
-        surface:   '#f4faf8',  // very light teal-tinted background
-        dark:      '#021f22',  // deepest teal-black
+        ink:       '#2b2420',  // espresso — primary text & dark sections
+        cream:     '#FFFDF9',  // warm white
+        muted:     '#6f6155',  // warm taupe for secondary text
+        gold:      '#9a6f3c',  // brass — CTA, icons, accents
+        'gold-lt': '#f1e6d6',  // light sand tint
+        surface:   '#f7f1e8',  // warm linen background
+        dark:      '#1b1512',  // deepest walnut
         highlight: '#eee296',  // warm yellow — optional contrast accent
       },
       fontFamily: {
