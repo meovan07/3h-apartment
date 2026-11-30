@@ -71,10 +71,11 @@ export default function Pricing({ prices }: { prices?: number[] }) {
                 </div>
 
                 <div className="mt-5 mb-6">
-                  <span className="font-serif text-[40px] font-bold leading-none text-ink">
-                    {formatVND(tier.priceVND)}
+                  <span className="font-serif text-[34px] font-bold leading-none text-ink">
+                    {formatVND(tier.monthlyVND)}
                   </span>
-                  <span className="text-[12px] ml-1.5 text-muted">{t('per_night')}</span>
+                  <span className="text-[12px] ml-1.5 text-muted">{t('per_month')}</span>
+                  <p className="mt-2 text-[12px] text-muted">{t('or_from', { price: formatVND(tier.priceVND) })}</p>
                 </div>
 
                 <ul className="flex flex-col gap-2.5 mb-7 flex-1">

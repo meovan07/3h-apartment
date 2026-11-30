@@ -170,7 +170,7 @@ export default function Hero({ fromPrice = 500_000 }: { fromPrice?: number }) {
               <span className="w-px h-8 bg-ink/10" />
               <div>
                 <p className="text-[9px] tracking-[2px] uppercase text-muted mb-1">{t('studios_label')}</p>
-                <p className="font-serif text-xl font-normal text-ink leading-none">14</p>
+                <p className="font-serif text-xl font-normal text-ink leading-none">13</p>
               </div>
               <span className="w-px h-8 bg-ink/10" />
               <div>

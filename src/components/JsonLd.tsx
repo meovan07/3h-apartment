@@ -6,8 +6,8 @@ export default function JsonLd({ locale }: { locale: string }) {
     name: '3H Apartment',
     url: `https://3hapartment.vn/${locale}`,
     description: isVi
-      ? '14 phòng studio riêng tư cách biển Mỹ Khê 1 km tại Đà Nẵng. Đầy đủ tiện nghi, thang máy, gia đình quản lý.'
-      : '14 private studio apartments 1 km from My Khe Beach, Da Nang. Fully equipped, elevator, family-run.',
+      ? '13 căn hộ đầy đủ nội thất (1 căn gia đình 2 phòng ngủ, 12 căn 1 phòng ngủ) cách biển Mỹ Khê 1 km tại Đà Nẵng. Thang máy, gia đình quản lý.'
+      : '13 fully furnished apartments (one 2-bedroom family unit, twelve one-bedrooms) 1 km from My Khe Beach, Da Nang. Elevator, family-run.',
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'K63/1 Chế Lan Viên',

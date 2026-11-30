@@ -41,8 +41,8 @@ export async function generateMetadata({
       ? '3H Apartment — Căn hộ studio gần biển Mỹ Khê, Đà Nẵng'
       : '3H Apartment — Studio Rentals Near My Khe Beach, Da Nang',
     description: isVi
-      ? '14 phòng studio riêng tư tại Mỹ An, Ngũ Hành Sơn, Đà Nẵng. Cách biển Mỹ Khê 1 km. Đầy đủ tiện nghi, thang máy, gia đình quản lý. Đặt phòng trực tiếp.'
-      : '14 private studio apartments in Mỹ An, Ngũ Hành Sơn, Da Nang. 1 km from My Khe Beach. Fully equipped, elevator, family-run. Book direct for best rates.',
+      ? '13 căn hộ đầy đủ nội thất tại Mỹ An, Ngũ Hành Sơn, Đà Nẵng. Cách biển Mỹ Khê 1 km. Đầy đủ tiện nghi, thang máy, gia đình quản lý. Đặt phòng trực tiếp.'
+      : '13 fully furnished apartments in Mỹ An, Ngũ Hành Sơn, Da Nang. 1 km from My Khe Beach. Fully equipped, elevator, family-run. Book direct for best rates.',
     keywords: isVi
       ? ['căn hộ Đà Nẵng', 'thuê phòng gần biển Mỹ Khê', 'studio Ngũ Hành Sơn', 'nhà trọ Đà Nẵng', '3H Apartment', 'phòng trọ Mỹ An']
       : ['Da Nang apartment', 'My Khe Beach accommodation', 'studio rental Da Nang', 'Ngu Hanh Son apartment', '3H Apartment', 'Da Nang studio'],

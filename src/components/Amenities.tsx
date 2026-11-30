@@ -3,13 +3,13 @@
 import { motion } from 'framer-motion'
 import {
   Wifi, ArrowUpDown, Car, UtensilsCrossed,
-  WashingMachine, Sun, PlaneLanding, PawPrint, LucideIcon, ArrowRight,
+  WashingMachine, Sun, PlaneLanding, Sparkles, LucideIcon, ArrowRight,
 } from 'lucide-react'
 import { amenityIcons } from '@/lib/data'
 import { useTranslations } from 'next-intl'
 
 const iconMap: Record<string, LucideIcon> = {
-  Wifi, ArrowUpDown, Car, UtensilsCrossed, WashingMachine, Sun, PlaneLanding, PawPrint,
+  Wifi, ArrowUpDown, Car, UtensilsCrossed, WashingMachine, Sun, PlaneLanding, Sparkles,
 }
 
 const ease = [0.22, 1, 0.36, 1] as const

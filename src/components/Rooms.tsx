@@ -57,10 +57,11 @@ function RoomCard({
         <div>
           <div className="flex items-baseline gap-1.5">
             <span className="font-serif text-[28px] font-normal leading-none text-ink">
-              {formatVND(room.priceVND)}
+              {formatVND(room.monthlyVND)}
             </span>
-            <span className="text-[11px] text-muted">{t('per_night')}</span>
+            <span className="text-[11px] text-muted">{t('per_month')}</span>
           </div>
+          <p className="mt-1.5 text-[11px] text-muted">{t('or_from', { price: formatVND(room.priceVND) })}</p>
         </div>
 
         {/* Name + specs */}
