@@ -4,6 +4,7 @@ import Hero from '@/components/Hero'
 import Stats from '@/components/Stats'
 import Rooms from '@/components/Rooms'
 import Amenities from '@/components/Amenities'
+import Gallery from '@/components/Gallery'
 import Testimonials from '@/components/Testimonials'
 import Pricing from '@/components/Pricing'
 import CityBanner from '@/components/CityBanner'
@@ -32,6 +33,7 @@ export default async function Home({
       <Hero fromPrice={Math.min(...prices)} />
       <Stats />
       <Rooms prices={prices} />
+      <Gallery />
       <Amenities />
       <Testimonials />
       <Pricing prices={prices} />

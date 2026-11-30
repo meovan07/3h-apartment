@@ -5,7 +5,8 @@
     "pricing": "Pricing",
     "location": "Location",
     "contact": "Contact",
-    "book": "Book now"
+    "book": "Book now",
+    "gallery": "Photos"
   },
   "hero": {
     "eyebrow": "1 km from My Khe Beach",
@@ -242,5 +243,18 @@
     "marble": "Marble Mountains",
     "airport": "Da Nang Airport",
     "hoian": "Hội An"
+  },
+  "gallery": {
+    "eyebrow": "Gallery",
+    "title": "Inside",
+    "titleAccent": "3H Apartment.",
+    "bedroom_balcony": "Bedroom opening onto the balcony",
+    "kitchen_101": "Kitchen and dining, family unit 101",
+    "bedroom_wide": "One-bedroom with work desk",
+    "bedroom_glass": "Large glass doors to the balcony",
+    "kitchenette": "Private kitchenette in every unit",
+    "bedroom_wardrobe": "Wardrobe and work corner",
+    "bedroom_curtains": "Sheer curtains, plenty of light",
+    "note": "Real photos of the apartments, with light and colour edited."
   }
 }

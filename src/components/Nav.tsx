@@ -13,6 +13,7 @@ export default function Nav() {
 
   const links = [
     { key: 'rooms',     label: t('rooms') },
+    { key: 'gallery',   label: t('gallery') },
     { key: 'amenities', label: t('amenities') },
     { key: 'pricing',   label: t('pricing') },
     { key: 'location',  label: t('location') },

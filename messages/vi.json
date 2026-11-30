@@ -5,7 +5,8 @@
     "pricing": "Giá thuê",
     "location": "Vị trí",
     "contact": "Liên hệ",
-    "book": "Đặt phòng"
+    "book": "Đặt phòng",
+    "gallery": "Hình ảnh"
   },
   "hero": {
     "eyebrow": "Cách biển Mỹ Khê 1 km",
@@ -242,5 +243,18 @@
     "marble": "Ngũ Hành Sơn",
     "airport": "Sân bay Đà Nẵng",
     "hoian": "Hội An"
+  },
+  "gallery": {
+    "eyebrow": "Hình ảnh",
+    "title": "Bên trong",
+    "titleAccent": "3H Apartment.",
+    "bedroom_balcony": "Phòng ngủ nhìn ra ban công",
+    "kitchen_101": "Bếp và bàn ăn căn gia đình 101",
+    "bedroom_wide": "Căn 1 phòng ngủ với bàn làm việc",
+    "bedroom_glass": "Cửa kính lớn ra ban công",
+    "kitchenette": "Bếp mini riêng trong mỗi căn",
+    "bedroom_wardrobe": "Tủ áo và góc làm việc",
+    "bedroom_curtains": "Rèm voan, nhiều ánh sáng",
+    "note": "Ảnh chụp thực tế tại căn hộ, đã chỉnh sáng và màu."
   }
 }
