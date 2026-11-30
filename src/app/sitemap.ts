@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next'
 
-const BASE = 'https://3hapartment.vn'
+const BASE = 'https://www.3hapartment.com'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date()

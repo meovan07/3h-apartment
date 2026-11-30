@@ -6,7 +6,7 @@ export default function JsonLd({ locale }: { locale: string }) {
     '@context': 'https://schema.org',
     '@type': 'LodgingBusiness',
     name: '3H Apartment',
-    url: `https://3hapartment.vn/${locale}`,
+    url: `https://www.3hapartment.com/${locale}`,
     description: isVi
       ? '13 căn hộ đầy đủ nội thất (1 căn gia đình 2 phòng ngủ, 12 căn 1 phòng ngủ) cách biển Mỹ Khê 1 km tại Đà Nẵng. Thang máy, gia đình quản lý.'
       : '13 fully furnished apartments (one 2-bedroom family unit, twelve one-bedrooms) 1 km from My Khe Beach, Da Nang. Elevator, family-run.',
