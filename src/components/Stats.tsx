@@ -28,7 +28,7 @@ export default function Stats() {
       <div
         className="absolute inset-0"
         style={{
-          background: 'linear-gradient(135deg, rgba(5,63,67,0.82) 0%, rgba(2,171,130,0.65) 100%)',
+          background: 'linear-gradient(135deg, rgba(43,36,32,0.82) 0%, rgba(154,111,60,0.65) 100%)',
         }}
       />
 

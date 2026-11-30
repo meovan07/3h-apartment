@@ -13,6 +13,7 @@ export default function Nav() {
 
   const links = [
     { key: 'rooms',     label: t('rooms') },
+    { key: 'gallery',   label: t('gallery') },
     { key: 'amenities', label: t('amenities') },
     { key: 'pricing',   label: t('pricing') },
     { key: 'location',  label: t('location') },
@@ -34,7 +35,7 @@ export default function Nav() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? 'bg-cream/95 backdrop-blur-md shadow-[0_1px_0_0_rgba(5,63,67,0.08)]'
+          ? 'bg-cream/95 backdrop-blur-md shadow-[0_1px_0_0_rgba(43,36,32,0.08)]'
           : 'bg-cream/80 backdrop-blur-sm'
       }`}
     >

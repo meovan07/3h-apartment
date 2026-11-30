@@ -5,20 +5,22 @@ import Image from 'next/image'
 import { motion } from 'framer-motion'
 import { MapPin, ArrowRight } from 'lucide-react'
 import { useTranslations } from 'next-intl'
+import { rooms } from '@/lib/data'
 
 const BLUR_URL =
   'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/wAARCAAIAAoDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABgUE/8QAIBAAAgIBBQEBAAAAAAAAAAAAAQIDBAUSITFBUf/EABUBAQEAAAAAAAAAAAAAAAAAAAED/8QAGBEAAgMAAAAAAAAAAAAAAAAAARFBYf/aAAwDAQACEQMRAD8AjVLRWqHtlJpWuvFPxJC7jj1H0JrNiySyREMY0jkdnXpAB5u0TdDfJJJJJP/Z'
 
 const slides = [
-  { src: 'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1400&q=85', alt: 'Studio interior' },
-  { src: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1400&q=85', alt: 'Living space' },
-  { src: 'https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1400&q=85', alt: 'Kitchenette' },
-  { src: 'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=1400&q=85', alt: 'Bathroom' },
+  { src: '/images/phong-ngu-ban-cong.jpg', alt: 'Phòng ngủ nhìn ra ban công' },
+  { src: '/images/bep-phong-an-101.jpg', alt: 'Bếp và bàn ăn căn gia đình 101' },
+  { src: '/images/phong-ngu-tu-ao.jpg', alt: 'Phòng ngủ với tủ áo và bàn làm việc' },
+  { src: '/images/bep-mini.jpg', alt: 'Bếp mini trong căn 1 phòng ngủ' },
 ]
 
 const ease = [0.22, 1, 0.36, 1] as const
 
-export default function Hero({ fromPrice = 500_000 }: { fromPrice?: number }) {
+export default function Hero() {
+  const fromPrice = Math.min(...rooms.map((r) => r.monthlyVND))
   const t = useTranslations('hero')
   const [active, setActive] = useState(0)
   const timerRef   = useRef<ReturnType<typeof setInterval> | null>(null)
@@ -164,13 +166,13 @@ export default function Hero({ fromPrice = 500_000 }: { fromPrice?: number }) {
               <div>
                 <p className="text-[9px] tracking-[2px] uppercase text-muted mb-1">{t('from_label')}</p>
                 <p className="font-serif text-xl font-normal text-ink leading-none">
-                  ₫{Math.round(fromPrice / 1000)}k<span className="text-muted text-[11px] font-sans ml-0.5">{t('per_night_short')}</span>
+                  {(fromPrice / 1_000_000).toLocaleString('vi-VN')}tr<span className="text-muted text-[11px] font-sans ml-0.5">{t('per_month_short')}</span>
                 </p>
               </div>
               <span className="w-px h-8 bg-ink/10" />
               <div>
                 <p className="text-[9px] tracking-[2px] uppercase text-muted mb-1">{t('studios_label')}</p>
-                <p className="font-serif text-xl font-normal text-ink leading-none">14</p>
+                <p className="font-serif text-xl font-normal text-ink leading-none">13</p>
               </div>
               <span className="w-px h-8 bg-ink/10" />
               <div>

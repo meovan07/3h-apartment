@@ -50,8 +50,8 @@ New booking enquiry from 3H Apartment website
 
 Name:       ${data.name}
 Phone/Zalo: ${data.phone}
-Check-in:   ${data.checkIn}
-Check-out:  ${data.checkOut}
+Move-in:    ${data.checkIn}
+Lease end:  ${data.checkOut}
 Floor pref: ${data.floor || 'No preference'}
 
 Message:

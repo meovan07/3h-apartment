@@ -5,107 +5,118 @@
     "pricing": "Pricing",
     "location": "Location",
     "contact": "Contact",
-    "book": "Book now"
+    "book": "Rent now",
+    "gallery": "Photos"
   },
   "hero": {
     "eyebrow": "1 km from My Khe Beach",
     "headline": "A place to rest by the",
     "headlineAccent": "ocean.",
-    "body": "Experience comfortable coastal living just 1 km from Mỹ Khê Beach, one of Đà Nẵng's most popular seaside destinations. Our family-run property offers 14 modern 27 m² studio apartments, carefully designed to provide a relaxing and home-like atmosphere — ideal for couples, solo travellers, digital nomads, or long-term guests.",
+    "body": "Comfortable coastal living just 1 km from Mỹ Khê Beach. Our family-run building has 13 fully furnished apartments for monthly rent: one 2-bedroom family unit on the ground floor and twelve 27 m² one-bedroom apartments on floors 2–4. Ideal for couples, small families, professionals and expats staying long term.",
     "slogan": "Home · Haven · Horizon",
     "cta_rooms": "View all rooms",
     "cta_contact": "Contact us",
-    "from_label": "From",
-    "per_night_short": "/night",
-    "studios_label": "Studios",
-    "beach_label": "Beach"
+    "from_label": "Rent from",
+    "studios_label": "Apartments",
+    "beach_label": "Beach",
+    "per_month_short": "/mo"
   },
   "stats": {
-    "units_value": "4.9 ★",
-    "units_label": "Guest rating",
-    "size_value": "Free",
-    "size_label": "WiFi & utilities",
-    "dist_value": "24/7",
-    "dist_label": "Self check-in",
+    "units_value": "Fully",
+    "units_label": "Furnished, move in ready",
+    "size_value": "Weekly",
+    "size_label": "Cleaning",
+    "dist_value": "Long stay",
+    "dist_label": "Monthly leases",
     "rating_value": "< 1h",
-    "rating_label": "Host response"
-  },
-  "booking": {
-    "checkin": "Check-in",
-    "checkout": "Check-out",
-    "guests": "Guests",
-    "cta": "Check Availability"
-  },
-  "testimonials": {
-    "eyebrow": "Guest Reviews",
-    "title": "What our",
-    "titleAccent": "guests say.",
-    "reviews": [
-      {
-        "quote": "Perfect location — just 5 minutes on foot to Mỹ Khê beach. The studio was spotless, quiet, and had everything we needed for the full week.",
-        "author": "Sarah T.",
-        "country": "Australia",
-        "date": "March 2025",
-        "source": "airbnb"
-      },
-      {
-        "quote": "Great value and an incredibly responsive host. Modern room, rock-solid WiFi, and the rooftop terrace is a lovely bonus at the end of the day.",
-        "author": "Marc D.",
-        "country": "France",
-        "date": "February 2025",
-        "source": "google"
-      },
-      {
-        "quote": "Stayed a full month working remotely. Reliable internet, a practical kitchenette, and the neighbourhood feels safe and local.",
-        "author": "James K.",
-        "country": "United Kingdom",
-        "date": "January 2025",
-        "source": "booking"
-      }
-    ]
+    "rating_label": "Owner response"
   },
   "rooms": {
     "eyebrow": "Our spaces",
-    "title": "Studios &",
-    "titleAccent": "rooms",
-    "book_now": "Book now",
-    "per_night": "/ night",
+    "title": "Apartments &",
+    "titleAccent": "spaces",
+    "book_now": "Rent now",
     "guests": "guests",
     "guests_count": "{count} guests",
     "units": "Units",
-    "room1_name": "Ground floor studio",
-    "room1_floor": "Floor 1",
-    "room1_desc": "Street-level convenience with direct garage access. Ideal for guests travelling by motorbike or bicycle.",
-    "room1_tags": ["Private bathroom", "Kitchenette", "Motorbike parking", "AC & WiFi"],
-    "room2_name": "Mid-floor studio",
-    "room2_floor": "Floor 2",
-    "room2_desc": "The perfect balance of privacy and access. Quiet rooms away from street noise, served by elevator.",
-    "room2_tags": ["Private bathroom", "Kitchenette", "Elevator", "AC & WiFi"],
-    "room3_name": "Upper floor studio",
-    "room3_floor": "Floors 3–4",
-    "room3_desc": "Elevated perspectives over the Mỹ An neighbourhood with partial views toward the sea on clear days.",
-    "room3_tags": ["Private bathroom", "Kitchenette", "Best city views", "AC & WiFi"],
+    "room1_name": "2-bedroom family apartment",
+    "room1_floor": "Floor 1 · Unit 101",
+    "room1_desc": "The largest unit in the building: two bedrooms, a full kitchen and dining table, next to the garage. Sleeps a family of 3–4.",
+    "room1_tags": [
+      "2 bedrooms",
+      "Kitchen & dining",
+      "Motorbike parking",
+      "AC & WiFi"
+    ],
+    "room2_name": "One-bedroom apartment",
+    "room2_floor": "Floor 2 · Units 201–204",
+    "room2_desc": "Fully furnished 27 m² apartment with large glass doors to a balcony. Quiet, served by elevator.",
+    "room2_tags": [
+      "Private bathroom",
+      "Kitchenette",
+      "Balcony",
+      "AC & WiFi"
+    ],
+    "room3_name": "Upper-floor one-bedroom",
+    "room3_floor": "Floors 3–4 · Units 301–404",
+    "room3_desc": "27 m² apartment higher up, bright and airy, looking over the Mỹ An neighbourhood.",
+    "room3_tags": [
+      "Private bathroom",
+      "Kitchenette",
+      "Balcony",
+      "Open views"
+    ],
     "rooftop_name": "Rooftop terrace",
     "rooftop_desc": "Open-air terrace shared by all guests. City views, drying area, and a perfect spot for sunrise coffee.",
-    "rooftop_tags": ["Open-air", "City views", "Shared space", "Free access"],
+    "rooftop_tags": [
+      "Open-air",
+      "City views",
+      "Shared space",
+      "Free access"
+    ],
     "rooftop_price": "Complimentary",
-    "rooftop_subtitle": "Available to all guests"
+    "rooftop_subtitle": "Available to all guests",
+    "per_month": "/ month"
   },
   "amenities": {
     "eyebrow": "Facilities",
     "title": "Everything you",
     "titleAccent": "need.",
-    "body": "Each studio at 3H Apartment comes fully equipped so you can settle in immediately. From high-speed WiFi to a private kitchenette, we've thought through the details so you don't have to.",
+    "body": "Every apartment at 3H comes fully furnished so you can move straight in. From fast WiFi and air conditioning to your own kitchen, we've thought through the details.",
     "cta": "Enquire now",
     "items": [
-      { "name": "WiFi", "desc": "High-speed fibre in every room" },
-      { "name": "Elevator", "desc": "Serving all 4 floors" },
-      { "name": "Motorbike parking", "desc": "Covered ground-floor garage, motorbike & bicycle only" },
-      { "name": "Kitchenette", "desc": "Fridge, kettle & cooking basics" },
-      { "name": "Laundry", "desc": "Shared washer available" },
-      { "name": "Rooftop terrace", "desc": "Open-air terrace & drying area" },
-      { "name": "Airport pick-up", "desc": "Airport transfer service available on request" },
-      { "name": "Pet-friendly", "desc": "Small pets welcome — please inform us in advance" }
+      {
+        "name": "WiFi",
+        "desc": "High-speed fibre in every room"
+      },
+      {
+        "name": "Elevator",
+        "desc": "Serving all 4 floors"
+      },
+      {
+        "name": "Motorbike parking",
+        "desc": "Covered ground-floor garage, motorbike & bicycle only"
+      },
+      {
+        "name": "Kitchenette",
+        "desc": "Fridge, kettle & cooking basics"
+      },
+      {
+        "name": "Laundry",
+        "desc": "Shared washer available"
+      },
+      {
+        "name": "Rooftop terrace",
+        "desc": "Open-air terrace & drying area"
+      },
+      {
+        "name": "Airport pick-up",
+        "desc": "Airport transfer service available on request"
+      },
+      {
+        "name": "Weekly cleaning",
+        "desc": "Apartment cleaned once a week, included in the service fee"
+      }
     ]
   },
   "pricing": {
@@ -113,28 +124,43 @@
     "title": "Simple, transparent",
     "titleAccent": "pricing.",
     "popular": "Most popular",
-    "per_night": "/ night",
-    "cta": "Book now",
-    "note": "Prices are per room per night · Includes all facilities · Contact us for monthly rates",
-    "tier1_label": "Ground floor",
+    "cta": "Rent now",
+    "note": "Monthly rent per apartment, fully furnished · Electricity 4,000 ₫/kWh · Water 150,000 ₫/person/month · Service fee 200,000 ₫/apartment/month (includes weekly cleaning) · No pets",
+    "tier1_label": "Family apartment",
     "tier1_floor": "Floor 1",
-    "tier1_units": "Units 1–2",
-    "tier1_features": ["27 m² private studio", "Private bathroom", "Kitchenette", "Garage access"],
-    "tier2_label": "Mid-floor",
+    "tier1_units": "Unit 101",
+    "tier1_features": [
+      "2 bedrooms, sleeps 3–4",
+      "Own kitchen & dining table",
+      "Fully furnished",
+      "Next to the garage"
+    ],
+    "tier2_label": "One-bedroom",
     "tier2_floor": "Floor 2",
-    "tier2_units": "Units 3–6",
-    "tier2_features": ["27 m² private studio", "Private bathroom", "Kitchenette", "Elevator access"],
-    "tier3_label": "Upper floor",
+    "tier2_units": "Units 201–204",
+    "tier2_features": [
+      "27 m², for 2 guests",
+      "Private bathroom",
+      "Kitchenette",
+      "Balcony"
+    ],
+    "tier3_label": "Upper one-bedroom",
     "tier3_floor": "Floors 3–4",
-    "tier3_units": "Units 7–14",
-    "tier3_features": ["27 m² private studio", "Private bathroom", "Kitchenette", "Best city views"]
+    "tier3_units": "Units 301–304, 401–404",
+    "tier3_features": [
+      "27 m², for 2 guests",
+      "Private bathroom",
+      "Kitchenette",
+      "Higher floor, open views"
+    ],
+    "per_month": "/ month"
   },
   "citybanner": {
     "eyebrow": "Đà Nẵng · Vietnam",
     "title": "Wake up to",
     "titleAccent": "ocean air.",
     "body": "Just 1 km from Mỹ Khê Beach — one of Asia's most celebrated coastal destinations. The sun, the sea, and the city skyline, all within reach.",
-    "cta": "Book your stay"
+    "cta": "Enquire now"
   },
   "location": {
     "eyebrow": "Find us",
@@ -145,15 +171,14 @@
     "phone": "+84 xxx xxx xxx",
     "facebook": "fb.com/3Hapartment",
     "address_short": "K63/1 Chế Lan Viên, Mỹ An, Ngũ Hành Sơn, Đà Nẵng",
-    "form_eyebrow": "Send a booking enquiry"
+    "form_eyebrow": "Send a rental enquiry"
   },
   "form": {
     "name": "Full name",
     "name_placeholder": "Nguyễn Văn A",
     "phone": "Phone / Zalo",
     "phone_placeholder": "+84 xxx xxx xxx",
-    "checkin": "Check-in",
-    "checkout": "Check-out",
+    "checkin": "Preferred move-in date",
     "floor": "Preferred floor",
     "message": "Message",
     "message_placeholder": "Any questions or special requests…",
@@ -163,12 +188,19 @@
     "error": "Something went wrong. Please call or message us directly.",
     "required": "*",
     "floor_none": "No preference",
-    "floor_1": "Floor 1 — Ground (500K ₫)",
-    "floor_2": "Floor 2 — Mid (550K ₫)",
-    "floor_3": "Floors 3–4 — Upper (600K ₫)",
+    "floor_1": "Floor 1 — 2-bedroom family apartment",
+    "floor_2": "Floor 2 — One-bedroom",
+    "floor_3": "Floors 3–4 — One-bedroom",
     "avail_checking": "Checking availability…",
-    "avail_free": "{count, plural, one {# room} other {# rooms}} free for these dates",
-    "avail_full": "Fully booked for these dates. You can still send a request and we will get back to you soon."
+    "avail_free": "{count, plural, one {# apartment} other {# apartments}} free from this date",
+    "avail_full": "Fully let from this date. You can still send a request and we will tell you when one frees up.",
+    "duration": "Lease length",
+    "duration_options": [
+      "3 months",
+      "6 months",
+      "12 months",
+      "Over 12 months"
+    ]
   },
   "footer": {
     "copyright": "© 2026 · Đỗ Mậu Biển & Phạm Thị Thanh Hồng · Đà Nẵng"
@@ -179,5 +211,17 @@
     "marble": "Marble Mountains",
     "airport": "Da Nang Airport",
     "hoian": "Hội An"
+  },
+  "gallery": {
+    "eyebrow": "Gallery",
+    "title": "Inside",
+    "titleAccent": "3H Apartment.",
+    "bedroom_balcony": "Bedroom opening onto the balcony",
+    "kitchen_101": "Kitchen and dining, family unit 101",
+    "bedroom_wide": "One-bedroom with work desk",
+    "bedroom_glass": "Large glass doors to the balcony",
+    "kitchenette": "Private kitchenette in every unit",
+    "bedroom_wardrobe": "Wardrobe and work corner",
+    "bedroom_curtains": "Sheer curtains, plenty of light"
   }
 }

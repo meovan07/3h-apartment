@@ -1,6 +1,6 @@
 export interface Room {
   id: number
-  priceVND: number
+  monthlyVND: number
   size: number
   maxGuests: number
   imgSrc: string
@@ -9,24 +9,24 @@ export interface Room {
 export const rooms: Room[] = [
   {
     id: 1,
-    priceVND: 500_000,
-    size: 27,
-    maxGuests: 2,
-    imgSrc: 'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=800&q=80',
+    monthlyVND: 26_000_000,
+    size: 54,
+    maxGuests: 4,
+    imgSrc: '/images/bep-phong-an-101.jpg',
   },
   {
     id: 2,
-    priceVND: 550_000,
+    monthlyVND: 12_500_000,
     size: 27,
     maxGuests: 2,
-    imgSrc: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80',
+    imgSrc: '/images/phong-ngu-tu-ao.jpg',
   },
   {
     id: 3,
-    priceVND: 600_000,
+    monthlyVND: 13_000_000,
     size: 27,
     maxGuests: 2,
-    imgSrc: 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80',
+    imgSrc: '/images/phong-ngu-ban-cong.jpg',
   },
 ]
 
@@ -39,19 +39,19 @@ export const amenityIcons = [
   'WashingMachine',
   'Sun',
   'PlaneLanding',
-  'PawPrint',
+  'Sparkles',
 ]
 
 export interface PricingTier {
   id: number
-  priceVND: number
+  monthlyVND: number
   hot?: boolean
 }
 
 export const pricingTiers: PricingTier[] = [
-  { id: 1, priceVND: 500_000 },
-  { id: 2, priceVND: 550_000, hot: true },
-  { id: 3, priceVND: 600_000 },
+  { id: 1, monthlyVND: 26_000_000 },
+  { id: 2, monthlyVND: 12_500_000, hot: true },
+  { id: 3, monthlyVND: 13_000_000 },
 ]
 
 export interface Distance {

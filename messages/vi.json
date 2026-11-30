@@ -5,136 +5,162 @@
     "pricing": "Giá thuê",
     "location": "Vị trí",
     "contact": "Liên hệ",
-    "book": "Đặt phòng"
+    "book": "Thuê ngay",
+    "gallery": "Hình ảnh"
   },
   "hero": {
     "eyebrow": "Cách biển Mỹ Khê 1 km",
     "headline": "Nơi nghỉ ngơi bên",
     "headlineAccent": "biển cả.",
-    "body": "Trải nghiệm cuộc sống ven biển thoải mái chỉ cách biển Mỹ Khê 1 km — một trong những bãi biển nổi tiếng nhất Đà Nẵng. Căn hộ gia đình với 14 phòng studio hiện đại 27 m², được thiết kế tỉ mỉ để mang lại không gian thư giãn như ở nhà — lý tưởng cho các cặp đôi, khách đi một mình, digital nomad hoặc khách lưu trú dài hạn.",
+    "body": "Sống thoải mái ven biển, chỉ cách biển Mỹ Khê 1 km. Tòa nhà gia đình với 13 căn hộ đầy đủ nội thất cho thuê theo tháng: 1 căn gia đình 2 phòng ngủ ở tầng 1 và 12 căn 1 phòng ngủ 27 m² từ tầng 2 đến tầng 4. Phù hợp cho cặp đôi, gia đình nhỏ, người đi làm và chuyên gia nước ngoài ở dài hạn.",
     "slogan": "Hân Hoan · Hòa Nhịp · Hướng Biển",
     "cta_rooms": "Xem tất cả phòng",
     "cta_contact": "Liên hệ",
-    "from_label": "Từ",
-    "per_night_short": "/đêm",
-    "studios_label": "Phòng",
-    "beach_label": "Biển"
+    "from_label": "Giá thuê từ",
+    "studios_label": "Căn hộ",
+    "beach_label": "Biển",
+    "per_month_short": "/tháng"
   },
   "stats": {
-    "units_value": "4.9 ★",
-    "units_label": "Đánh giá khách",
-    "size_value": "Miễn phí",
-    "size_label": "WiFi & tiện ích",
-    "dist_value": "24/7",
-    "dist_label": "Tự nhận phòng",
+    "units_value": "Đầy đủ",
+    "units_label": "Nội thất, dọn vào ở ngay",
+    "size_value": "Hằng tuần",
+    "size_label": "Dọn phòng",
+    "dist_value": "Dài hạn",
+    "dist_label": "Thuê theo tháng",
     "rating_value": "< 1h",
-    "rating_label": "Phản hồi của host"
-  },
-  "booking": {
-    "checkin": "Nhận phòng",
-    "checkout": "Trả phòng",
-    "guests": "Khách",
-    "cta": "Kiểm tra phòng trống"
-  },
-  "testimonials": {
-    "eyebrow": "Đánh giá khách",
-    "title": "Khách hàng",
-    "titleAccent": "nói gì.",
-    "reviews": [
-      {
-        "quote": "Vị trí cực kỳ thuận tiện — đi bộ 5 phút ra biển Mỹ Khê. Phòng sạch sẽ, yên tĩnh và đầy đủ tiện nghi cho cả tuần.",
-        "author": "Sarah T.",
-        "country": "Úc",
-        "date": "Tháng 3, 2025",
-        "source": "airbnb"
-      },
-      {
-        "quote": "Giá rất hợp lý, chủ nhà phản hồi siêu nhanh. Phòng hiện đại, WiFi ổn định, sân thượng là điểm cộng tuyệt vời.",
-        "author": "Marc D.",
-        "country": "Pháp",
-        "date": "Tháng 2, 2025",
-        "source": "google"
-      },
-      {
-        "quote": "Lưu trú cả tháng để làm việc từ xa. Kết nối internet ổn định, bếp tiện dụng, khu phố yên bình và an toàn.",
-        "author": "James K.",
-        "country": "Anh",
-        "date": "Tháng 1, 2025",
-        "source": "booking"
-      }
-    ]
+    "rating_label": "Phản hồi của chủ nhà"
   },
   "rooms": {
     "eyebrow": "Không gian của chúng tôi",
-    "title": "Studio &",
-    "titleAccent": "phòng nghỉ",
-    "book_now": "Đặt ngay",
-    "per_night": "/ đêm",
+    "title": "Căn hộ &",
+    "titleAccent": "không gian",
+    "book_now": "Thuê ngay",
     "guests": "khách",
     "guests_count": "{count} khách",
     "units": "Phòng",
-    "room1_name": "Studio tầng trệt",
-    "room1_floor": "Tầng 1",
-    "room1_desc": "Tiện lợi với lối vào garage trực tiếp. Lý tưởng cho khách đi xe máy hoặc xe đạp.",
-    "room1_tags": ["Phòng tắm riêng", "Bếp mini", "Đỗ xe máy", "Điều hòa & WiFi"],
-    "room2_name": "Studio tầng giữa",
-    "room2_floor": "Tầng 2",
-    "room2_desc": "Cân bằng hoàn hảo giữa riêng tư và tiện lợi. Phòng yên tĩnh, xa tiếng ồn, có thang máy.",
-    "room2_tags": ["Phòng tắm riêng", "Bếp mini", "Thang máy", "Điều hòa & WiFi"],
-    "room3_name": "Studio tầng cao",
-    "room3_floor": "Tầng 3–4",
-    "room3_desc": "Nhìn ra khu Mỹ An, một số phòng có tầm nhìn ra biển vào những ngày trời quang.",
-    "room3_tags": ["Phòng tắm riêng", "Bếp mini", "View đẹp nhất", "Điều hòa & WiFi"],
+    "room1_name": "Căn gia đình 2 phòng ngủ",
+    "room1_floor": "Tầng 1 · Căn 101",
+    "room1_desc": "Căn lớn nhất tòa nhà: 2 phòng ngủ, bếp và bàn ăn riêng, ngay cạnh garage. Phù hợp gia đình 3–4 người.",
+    "room1_tags": [
+      "2 phòng ngủ",
+      "Bếp & bàn ăn",
+      "Đỗ xe máy",
+      "Điều hòa & WiFi"
+    ],
+    "room2_name": "Căn 1 phòng ngủ",
+    "room2_floor": "Tầng 2 · Căn 201–204",
+    "room2_desc": "Căn 27 m² đầy đủ nội thất, cửa kính lớn ra ban công, yên tĩnh, có thang máy.",
+    "room2_tags": [
+      "Phòng tắm riêng",
+      "Bếp mini",
+      "Ban công",
+      "Điều hòa & WiFi"
+    ],
+    "room3_name": "Căn 1 phòng ngủ tầng cao",
+    "room3_floor": "Tầng 3–4 · Căn 301–404",
+    "room3_desc": "Căn 27 m² ở tầng cao, thoáng và nhiều ánh sáng, nhìn ra khu Mỹ An.",
+    "room3_tags": [
+      "Phòng tắm riêng",
+      "Bếp mini",
+      "Ban công",
+      "View thoáng"
+    ],
     "rooftop_name": "Sân thượng",
     "rooftop_desc": "Sân thượng mở dùng chung cho tất cả khách. View thành phố, khu phơi đồ, lý tưởng để thưởng thức cà phê buổi sáng.",
-    "rooftop_tags": ["Ngoài trời", "View thành phố", "Dùng chung", "Miễn phí"],
+    "rooftop_tags": [
+      "Ngoài trời",
+      "View thành phố",
+      "Dùng chung",
+      "Miễn phí"
+    ],
     "rooftop_price": "Miễn phí",
-    "rooftop_subtitle": "Dành cho tất cả khách lưu trú"
+    "rooftop_subtitle": "Dành cho tất cả khách lưu trú",
+    "per_month": "/ tháng"
   },
   "amenities": {
     "eyebrow": "Tiện ích",
     "title": "Mọi thứ bạn",
     "titleAccent": "cần.",
-    "body": "Mỗi phòng studio tại 3H Apartment đều được trang bị đầy đủ để bạn có thể vào ở ngay. Từ WiFi tốc độ cao đến bếp mini riêng — chúng tôi đã chuẩn bị chu đáo.",
+    "body": "Mỗi căn hộ tại 3H Apartment đều có đầy đủ nội thất để bạn dọn vào ở ngay. Từ WiFi tốc độ cao, máy lạnh đến bếp riêng, chúng tôi đã chuẩn bị chu đáo.",
     "cta": "Liên hệ ngay",
     "items": [
-      { "name": "WiFi", "desc": "Cáp quang tốc độ cao trong mỗi phòng" },
-      { "name": "Thang máy", "desc": "Phục vụ tất cả 4 tầng" },
-      { "name": "Đỗ xe máy", "desc": "Garage có mái tầng trệt, chỉ dành cho xe máy & xe đạp" },
-      { "name": "Bếp mini", "desc": "Tủ lạnh, ấm đun nước & dụng cụ cơ bản" },
-      { "name": "Giặt đồ", "desc": "Máy giặt dùng chung" },
-      { "name": "Sân thượng", "desc": "Sân thượng ngoài trời & khu phơi đồ" },
-      { "name": "Đưa đón sân bay", "desc": "Dịch vụ đưa đón sân bay theo yêu cầu" },
-      { "name": "Thú cưng", "desc": "Chào đón thú cưng nhỏ — vui lòng thông báo trước" }
+      {
+        "name": "WiFi",
+        "desc": "Cáp quang tốc độ cao trong mỗi phòng"
+      },
+      {
+        "name": "Thang máy",
+        "desc": "Phục vụ tất cả 4 tầng"
+      },
+      {
+        "name": "Đỗ xe máy",
+        "desc": "Garage có mái tầng trệt, chỉ dành cho xe máy & xe đạp"
+      },
+      {
+        "name": "Bếp mini",
+        "desc": "Tủ lạnh, ấm đun nước & dụng cụ cơ bản"
+      },
+      {
+        "name": "Giặt đồ",
+        "desc": "Máy giặt dùng chung"
+      },
+      {
+        "name": "Sân thượng",
+        "desc": "Sân thượng ngoài trời & khu phơi đồ"
+      },
+      {
+        "name": "Đưa đón sân bay",
+        "desc": "Dịch vụ đưa đón sân bay theo yêu cầu"
+      },
+      {
+        "name": "Dọn phòng hằng tuần",
+        "desc": "Vệ sinh căn hộ 1 lần mỗi tuần, đã gồm trong phí dịch vụ"
+      }
     ]
   },
   "pricing": {
     "eyebrow": "Bảng giá",
     "title": "Giá rõ ràng,",
-    "titleAccent": "không phụ thu.",
+    "titleAccent": "minh bạch.",
     "popular": "Phổ biến nhất",
-    "per_night": "/ đêm",
-    "cta": "Đặt ngay",
-    "note": "Giá mỗi phòng mỗi đêm · Bao gồm tất cả tiện nghi · Liên hệ để biết giá thuê theo tháng",
-    "tier1_label": "Tầng trệt",
+    "cta": "Thuê ngay",
+    "note": "Giá thuê theo tháng cho mỗi căn, đầy đủ nội thất · Điện 4.000 ₫/kWh · Nước 150.000 ₫/người/tháng · Phí dịch vụ 200.000 ₫/căn/tháng (gồm dọn phòng 1 lần/tuần) · Không nhận thú cưng",
+    "tier1_label": "Căn gia đình",
     "tier1_floor": "Tầng 1",
-    "tier1_units": "Phòng 1–2",
-    "tier1_features": ["Studio riêng 27 m²", "Phòng tắm riêng", "Bếp mini", "Garage"],
-    "tier2_label": "Tầng giữa",
+    "tier1_units": "Căn 101",
+    "tier1_features": [
+      "2 phòng ngủ, cho 3–4 người",
+      "Bếp & bàn ăn riêng",
+      "Đầy đủ nội thất",
+      "Cạnh garage"
+    ],
+    "tier2_label": "1 phòng ngủ",
     "tier2_floor": "Tầng 2",
-    "tier2_units": "Phòng 3–6",
-    "tier2_features": ["Studio riêng 27 m²", "Phòng tắm riêng", "Bếp mini", "Thang máy"],
-    "tier3_label": "Tầng cao",
+    "tier2_units": "Căn 201–204",
+    "tier2_features": [
+      "Căn 27 m², cho 2 người",
+      "Phòng tắm riêng",
+      "Bếp mini",
+      "Ban công"
+    ],
+    "tier3_label": "1 phòng ngủ tầng cao",
     "tier3_floor": "Tầng 3–4",
-    "tier3_units": "Phòng 7–14",
-    "tier3_features": ["Studio riêng 27 m²", "Phòng tắm riêng", "Bếp mini", "View đẹp nhất"]
+    "tier3_units": "Căn 301–304, 401–404",
+    "tier3_features": [
+      "Căn 27 m², cho 2 người",
+      "Phòng tắm riêng",
+      "Bếp mini",
+      "Tầng cao, view thoáng"
+    ],
+    "per_month": "/ tháng"
   },
   "citybanner": {
     "eyebrow": "Đà Nẵng · Việt Nam",
     "title": "Thức dậy cùng",
     "titleAccent": "gió biển.",
     "body": "Chỉ 1 km đến bãi biển Mỹ Khê — một trong những bờ biển đẹp nhất châu Á. Ánh nắng, mặt biển và phố thị Đà Nẵng, tất cả trong tầm tay.",
-    "cta": "Đặt phòng ngay"
+    "cta": "Liên hệ thuê"
   },
   "location": {
     "eyebrow": "Tìm chúng tôi",
@@ -145,15 +171,14 @@
     "phone": "+84 xxx xxx xxx",
     "facebook": "fb.com/3Hapartment",
     "address_short": "K63/1 Chế Lan Viên, Mỹ An, Ngũ Hành Sơn, Đà Nẵng",
-    "form_eyebrow": "Gửi yêu cầu đặt phòng"
+    "form_eyebrow": "Gửi yêu cầu thuê căn hộ"
   },
   "form": {
     "name": "Họ và tên",
     "name_placeholder": "Nguyễn Văn A",
     "phone": "Điện thoại / Zalo",
     "phone_placeholder": "+84 xxx xxx xxx",
-    "checkin": "Nhận phòng",
-    "checkout": "Trả phòng",
+    "checkin": "Ngày dự kiến dọn vào",
     "floor": "Tầng ưu tiên",
     "message": "Lời nhắn",
     "message_placeholder": "Câu hỏi hoặc yêu cầu đặc biệt…",
@@ -163,12 +188,19 @@
     "error": "Có lỗi xảy ra. Vui lòng gọi điện hoặc nhắn tin trực tiếp cho chúng tôi.",
     "required": "*",
     "floor_none": "Không ưu tiên",
-    "floor_1": "Tầng 1 — Trệt (500K ₫)",
-    "floor_2": "Tầng 2 — Giữa (550K ₫)",
-    "floor_3": "Tầng 3–4 — Cao (600K ₫)",
+    "floor_1": "Tầng 1 — Căn gia đình 2 phòng ngủ",
+    "floor_2": "Tầng 2 — Căn 1 phòng ngủ",
+    "floor_3": "Tầng 3–4 — Căn 1 phòng ngủ",
     "avail_checking": "Đang kiểm tra phòng trống…",
-    "avail_free": "Còn {count} phòng trống cho các ngày này",
-    "avail_full": "Các ngày này đã kín phòng. Bạn vẫn có thể gửi yêu cầu, chúng tôi sẽ báo lại sớm."
+    "avail_free": "Còn {count} căn trống từ ngày này",
+    "avail_full": "Hiện đã kín căn từ ngày này. Bạn vẫn có thể gửi yêu cầu, chúng tôi sẽ báo lại khi có căn trống.",
+    "duration": "Thời gian thuê",
+    "duration_options": [
+      "3 tháng",
+      "6 tháng",
+      "12 tháng",
+      "Trên 12 tháng"
+    ]
   },
   "footer": {
     "copyright": "© 2026 · Đỗ Mậu Biển & Phạm Thị Thanh Hồng · Đà Nẵng"
@@ -179,5 +211,17 @@
     "marble": "Ngũ Hành Sơn",
     "airport": "Sân bay Đà Nẵng",
     "hoian": "Hội An"
+  },
+  "gallery": {
+    "eyebrow": "Hình ảnh",
+    "title": "Bên trong",
+    "titleAccent": "3H Apartment.",
+    "bedroom_balcony": "Phòng ngủ nhìn ra ban công",
+    "kitchen_101": "Bếp và bàn ăn căn gia đình 101",
+    "bedroom_wide": "Căn 1 phòng ngủ với bàn làm việc",
+    "bedroom_glass": "Cửa kính lớn ra ban công",
+    "kitchenette": "Bếp mini riêng trong mỗi căn",
+    "bedroom_wardrobe": "Tủ áo và góc làm việc",
+    "bedroom_curtains": "Rèm voan, nhiều ánh sáng"
   }
 }

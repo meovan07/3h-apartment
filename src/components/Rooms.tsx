@@ -33,7 +33,7 @@ function RoomCard({
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-80px' }}
       transition={{ duration: 0.65, ease, delay }}
-      className="group flex flex-col bg-cream rounded-2xl overflow-hidden shadow-[0_2px_16px_rgba(5,63,67,0.07)] hover:shadow-[0_6px_28px_rgba(5,63,67,0.12)] transition-shadow duration-300"
+      className="group flex flex-col bg-cream rounded-2xl overflow-hidden shadow-[0_2px_16px_rgba(43,36,32,0.07)] hover:shadow-[0_6px_28px_rgba(43,36,32,0.12)] transition-shadow duration-300"
     >
       {/* Image */}
       <div className="relative h-[260px] bg-dark">
@@ -57,9 +57,9 @@ function RoomCard({
         <div>
           <div className="flex items-baseline gap-1.5">
             <span className="font-serif text-[28px] font-normal leading-none text-ink">
-              {formatVND(room.priceVND)}
+              {formatVND(room.monthlyVND)}
             </span>
-            <span className="text-[11px] text-muted">{t('per_night')}</span>
+            <span className="text-[11px] text-muted">{t('per_month')}</span>
           </div>
         </div>
 
@@ -106,7 +106,7 @@ function RoomCard({
   )
 }
 
-export default function Rooms({ prices }: { prices?: number[] }) {
+export default function Rooms() {
   const t = useTranslations('rooms')
 
   const roomTranslations: Record<number, RoomTranslations> = {
@@ -134,7 +134,7 @@ export default function Rooms({ prices }: { prices?: number[] }) {
 
         {/* 3-column equal room grid */}
         <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
-          {rooms.map((r, i) => ({ ...r, priceVND: prices?.[i] ?? r.priceVND })).map((room, i) => (
+          {rooms.map((room, i) => (
             <RoomCard
               key={room.id}
               room={room}

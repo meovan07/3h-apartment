@@ -16,7 +16,7 @@ export default async function Image({ params }: { params: { locale: string } }) 
           height: '100%',
           display: 'flex',
           position: 'relative',
-          background: '#053f43',
+          background: '#2b2420',
         }}
       >
         {/* Background photo */}
@@ -37,7 +37,7 @@ export default async function Image({ params }: { params: { locale: string } }) 
           style={{
             position: 'absolute',
             inset: 0,
-            background: 'linear-gradient(135deg, rgba(5,63,67,0.55) 0%, rgba(5,63,67,0.92) 100%)',
+            background: 'linear-gradient(135deg, rgba(43,36,32,0.55) 0%, rgba(43,36,32,0.92) 100%)',
           }}
         />
 
@@ -62,7 +62,7 @@ export default async function Image({ params }: { params: { locale: string } }) 
               width: 56,
               height: 56,
               borderRadius: 12,
-              background: '#02ab82',
+              background: '#9a6f3c',
               marginBottom: 24,
             }}
           >
@@ -72,7 +72,7 @@ export default async function Image({ params }: { params: { locale: string } }) 
           {/* Eyebrow */}
           <span
             style={{
-              color: '#02ab82',
+              color: '#9a6f3c',
               fontSize: 15,
               fontWeight: 600,
               letterSpacing: '3px',
@@ -117,16 +117,16 @@ export default async function Image({ params }: { params: { locale: string } }) 
               style={{
                 display: 'flex',
                 alignItems: 'center',
-                background: 'rgba(2,171,130,0.18)',
-                border: '1.5px solid rgba(2,171,130,0.5)',
+                background: 'rgba(154,111,60,0.18)',
+                border: '1.5px solid rgba(154,111,60,0.5)',
                 borderRadius: 8,
                 padding: '10px 22px',
-                color: '#02ab82',
+                color: '#9a6f3c',
                 fontSize: 16,
                 fontWeight: 600,
               }}
             >
-              {isVi ? 'Từ 500.000 ₫ / đêm' : 'From 500,000 VND / night'}
+              {isVi ? 'Thuê từ 12,5 triệu ₫ / tháng' : 'Monthly rent from 12.5M VND'}
             </div>
             <div
               style={{
