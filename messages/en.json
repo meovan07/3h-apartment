@@ -168,10 +168,10 @@
     "titleAccent": "location.",
     "address": "K63/1 Chế Lan Viên,\nPhường Mỹ An, Quận Ngũ Hành Sơn, TP. Đà Nẵng",
     "contact_title": "Contact us",
-    "phone": "+84 xxx xxx xxx",
-    "facebook": "fb.com/3Hapartment",
+    "facebook": "Facebook: 3H Apartment Da Nang",
     "address_short": "K63/1 Chế Lan Viên, Mỹ An, Ngũ Hành Sơn, Đà Nẵng",
-    "form_eyebrow": "Send a rental enquiry"
+    "form_eyebrow": "Send a rental enquiry",
+    "phone_zalo": "Call / Zalo"
   },
   "form": {
     "name": "Full name",
