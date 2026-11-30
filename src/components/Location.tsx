@@ -1,7 +1,8 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { MapPin, Phone, ExternalLink, Navigation } from 'lucide-react'
+import { MapPin, Phone, ExternalLink, Navigation, MessageCircle } from 'lucide-react'
+import { PHONES, WHATSAPP, FACEBOOK_URL } from '@/lib/contact'
 import { distances } from '@/lib/data'
 import { useTranslations } from 'next-intl'
 import ContactForm from './ContactForm'
@@ -122,15 +123,27 @@ export default function Location() {
             <div className="mb-8 border-b border-ink/10 pb-8">
               <h3 className="mb-5 font-serif text-2xl font-normal text-ink">{t('contact_title')}</h3>
               <div className="flex flex-col gap-3.5">
+                {PHONES.map((p) => (
+                  <a
+                    key={p}
+                    href={`tel:+84${p.replace(/\s/g, '').slice(1)}`}
+                    className="flex items-center gap-3 text-[13px] text-muted transition-colors hover:text-gold"
+                  >
+                    <Phone size={14} className="shrink-0 text-gold" />
+                    <span>{p} <span className="text-muted/60">· {t('phone_zalo')}</span></span>
+                  </a>
+                ))}
                 <a
-                  href={`tel:${t('phone').replace(/\s/g, '')}`}
+                  href={`https://wa.me/84${WHATSAPP.replace(/\s/g, '').slice(1)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="flex items-center gap-3 text-[13px] text-muted transition-colors hover:text-gold"
                 >
-                  <Phone size={14} className="shrink-0 text-gold" />
-                  <span>{t('phone')}</span>
+                  <MessageCircle size={14} className="shrink-0 text-gold" />
+                  <span>{WHATSAPP} <span className="text-muted/60">· WhatsApp</span></span>
                 </a>
                 <a
-                  href="https://fb.com/3Hapartment"
+                  href={FACEBOOK_URL}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 text-[13px] text-muted transition-colors hover:text-gold"

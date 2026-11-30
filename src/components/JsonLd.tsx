@@ -1,3 +1,5 @@
+import { FACEBOOK_URL } from '@/lib/contact'
+
 export default function JsonLd({ locale }: { locale: string }) {
   const isVi = locale === 'vi'
   const schema = {
@@ -21,6 +23,8 @@ export default function JsonLd({ locale }: { locale: string }) {
       latitude: 16.040982,
       longitude: 108.24667,
     },
+    telephone: '+84989157793',
+    sameAs: [FACEBOOK_URL],
     priceRange: '12.500.000 – 26.000.000 VND / tháng',
     currenciesAccepted: 'VND',
     paymentAccepted: 'Cash, Bank Transfer',
@@ -33,12 +37,6 @@ export default function JsonLd({ locale }: { locale: string }) {
       { '@type': 'LocationFeatureSpecification', name: 'Laundry facilities', value: true },
       { '@type': 'LocationFeatureSpecification', name: 'Rooftop terrace', value: true },
     ],
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.9',
-      bestRating: '5',
-      reviewCount: '48',
-    },
   }
 
   return (
