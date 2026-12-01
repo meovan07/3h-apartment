@@ -222,6 +222,11 @@
     "bedroom_glass": "Cửa kính lớn ra ban công",
     "kitchenette": "Bếp mini riêng trong mỗi căn",
     "bedroom_wardrobe": "Tủ áo và góc làm việc",
-    "bedroom_curtains": "Rèm voan, nhiều ánh sáng"
+    "bedroom_curtains": "Rèm voan, nhiều ánh sáng",
+    "bedroom_cove": "Phòng ngủ có đèn hắt trần",
+    "bedroom_partition": "Vách kính ngăn phòng ngủ",
+    "bedroom_desk": "Giường đôi, tủ áo và bàn làm việc",
+    "bathroom": "Phòng tắm có máy giặt và máy sấy",
+    "dining": "Góc bàn ăn cạnh bếp"
   }
 }

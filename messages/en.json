@@ -222,6 +222,11 @@
     "bedroom_glass": "Large glass doors to the balcony",
     "kitchenette": "Private kitchenette in every unit",
     "bedroom_wardrobe": "Wardrobe and work corner",
-    "bedroom_curtains": "Sheer curtains, plenty of light"
+    "bedroom_curtains": "Sheer curtains, plenty of light",
+    "bedroom_cove": "Bedroom with cove lighting",
+    "bedroom_partition": "Glass partition to the bedroom",
+    "bedroom_desk": "Double bed, wardrobe and desk",
+    "bathroom": "Bathroom with washer and dryer",
+    "dining": "Dining corner by the kitchen"
   }
 }
