@@ -15,6 +15,11 @@ const photos = [
   { src: '/images/bep-mini.jpg', key: 'kitchenette', pos: 'object-[60%_60%]', mobile: 'aspect-square', desktop: 'md:col-[1/3] md:row-[8/12]' },
   { src: '/images/phong-ngu-tu-ao.jpg', key: 'bedroom_wardrobe', pos: 'object-[50%_65%]', mobile: 'aspect-square', desktop: 'md:col-[3/6] md:row-[8/12]' },
   { src: '/images/phong-ngu-rem-trang.jpg', key: 'bedroom_curtains', pos: 'object-[50%_60%]', mobile: 'aspect-square', desktop: 'md:col-[6/9] md:row-[8/12]' },
+  { src: '/images/phong-ngu-den-hat.jpg', key: 'bedroom_cove', pos: 'object-[50%_45%]', mobile: 'aspect-square', desktop: 'md:col-[1/4] md:row-[12/16]' },
+  { src: '/images/phong-ngu-vach-kinh.jpg', key: 'bedroom_partition', pos: 'object-[50%_55%]', mobile: 'aspect-square', desktop: 'md:col-[4/6] md:row-[12/16]' },
+  { src: '/images/phong-ngu-ban-lam-viec.jpg', key: 'bedroom_desk', pos: 'object-[50%_60%]', mobile: 'aspect-square', desktop: 'md:col-[6/9] md:row-[12/16]' },
+  { src: '/images/phong-tam-may-giat.jpg', key: 'bathroom', pos: 'object-[50%_50%]', mobile: 'aspect-square', desktop: 'md:col-[1/4] md:row-[16/20]' },
+  { src: '/images/ban-an-bep.jpg', key: 'dining', pos: 'object-[50%_60%]', mobile: 'col-span-2 aspect-[2/1]', desktop: 'md:col-[4/9] md:row-[16/20]' },
 ] as const
 
 const ease = [0.22, 1, 0.36, 1] as const
