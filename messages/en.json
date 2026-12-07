@@ -58,7 +58,7 @@
       "AC & WiFi"
     ],
     "room3_name": "Upper-floor one-bedroom",
-    "room3_floor": "Floors 3–4 · Units 301–404",
+    "room3_floor": "Floors 3–4 · Units 301–304, 401 available",
     "room3_desc": "27 m² apartment higher up, bright and airy, looking over the Mỹ An neighbourhood.",
     "room3_tags": [
       "Private bathroom",
@@ -146,7 +146,7 @@
     ],
     "tier3_label": "Upper one-bedroom",
     "tier3_floor": "Floors 3–4",
-    "tier3_units": "Units 301–304, 401–404",
+    "tier3_units": "Units 301–304, 401 (402–404 rented)",
     "tier3_features": [
       "27 m², for 2 guests",
       "Private bathroom",
