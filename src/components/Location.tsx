@@ -2,13 +2,10 @@
 
 import { motion } from 'framer-motion'
 import { MapPin, Phone, ExternalLink, Navigation, MessageCircle } from 'lucide-react'
-import { PHONES, WHATSAPP, FACEBOOK_URL } from '@/lib/contact'
+import { PHONES, WHATSAPP, FACEBOOK_URL, MAPS_URL, MAPS_EMBED_URL } from '@/lib/contact'
 import { distances } from '@/lib/data'
 import { useTranslations } from 'next-intl'
 import ContactForm from './ContactForm'
-
-const MAPS_EMBED =
-  'https://maps.google.com/maps?q=16.040982,108.246670&output=embed&hl=vi&z=17'
 
 const distanceTranslationKeys = [
   'beach',
@@ -89,7 +86,7 @@ export default function Location() {
             <div className="flex flex-col gap-2">
               <div className="relative h-[280px] w-full overflow-hidden rounded-xl border border-ink/10">
                 <iframe
-                  src={MAPS_EMBED}
+                  src={MAPS_EMBED_URL}
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
@@ -101,12 +98,13 @@ export default function Location() {
                 />
               </div>
               <a
-                href="https://maps.google.com/maps?q=16.040982,108.246670"
+                href={MAPS_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="self-end text-[11px] text-gold hover:underline font-medium"
+                className="inline-flex items-center justify-center gap-2 self-start bg-gold text-cream text-[11px] font-semibold tracking-wide px-6 py-3 rounded-lg hover:bg-ink transition-colors duration-300"
               >
-                Open in Google Maps →
+                <Navigation size={14} />
+                {t('directions')}
               </a>
             </div>
           </motion.div>
@@ -151,10 +149,15 @@ export default function Location() {
                   <ExternalLink size={14} className="shrink-0 text-gold" />
                   <span>{t('facebook')}</span>
                 </a>
-                <div className="flex items-start gap-3 text-[13px] text-muted">
+                <a
+                  href={MAPS_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-start gap-3 text-[13px] text-muted transition-colors hover:text-gold"
+                >
                   <Navigation size={14} className="mt-0.5 shrink-0 text-gold" />
                   <span>{t('address_short')}</span>
-                </div>
+                </a>
               </div>
             </div>
 

@@ -171,7 +171,8 @@
     "facebook": "Facebook: 3H Apartment Da Nang",
     "address_short": "K63/1 Chế Lan Viên, Mỹ An, Ngũ Hành Sơn, Đà Nẵng",
     "form_eyebrow": "Send a rental enquiry",
-    "phone_zalo": "Call / Zalo"
+    "phone_zalo": "Call / Zalo",
+    "directions": "Directions"
   },
   "form": {
     "name": "Full name",

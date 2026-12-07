@@ -1,4 +1,4 @@
-import { FACEBOOK_URL } from '@/lib/contact'
+import { FACEBOOK_URL, MAPS_URL } from '@/lib/contact'
 
 export default function JsonLd({ locale }: { locale: string }) {
   const isVi = locale === 'vi'
@@ -24,7 +24,8 @@ export default function JsonLd({ locale }: { locale: string }) {
       longitude: 108.24667,
     },
     telephone: '+84989157793',
-    sameAs: [FACEBOOK_URL],
+    hasMap: MAPS_URL,
+    sameAs: [FACEBOOK_URL, MAPS_URL],
     priceRange: '12.500.000 – 26.000.000 VND / tháng',
     currenciesAccepted: 'VND',
     paymentAccepted: 'Cash, Bank Transfer',
