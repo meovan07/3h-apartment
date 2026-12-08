@@ -35,6 +35,14 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params
   const isVi = locale === 'vi'
+  const ogImage = {
+    url: `/og/og-${isVi ? 'vi' : 'en'}.jpg`,
+    width: 1200,
+    height: 630,
+    alt: isVi
+      ? '3H Apartment Đà Nẵng — Căn hộ studio mới 100%, full nội thất, gần biển Mỹ Khê'
+      : '3H Apartment Da Nang — Brand-new, fully furnished studios near My Khe Beach',
+  }
 
   return {
     metadataBase: new URL(BASE),
@@ -66,6 +74,7 @@ export async function generateMetadata({
       description: isVi
         ? 'Căn hộ cho thuê theo tháng từ 12,5 triệu ₫. Cách biển Mỹ Khê 1 km, đầy đủ nội thất, gia đình quản lý.'
         : 'Furnished apartments for monthly rent from 12.5M VND. 1 km from My Khe Beach, family-run.',
+      images: [ogImage],
     },
     twitter: {
       card: 'summary_large_image',
@@ -73,6 +82,7 @@ export async function generateMetadata({
       description: isVi
         ? 'Căn hộ cho thuê theo tháng từ 12,5 triệu ₫. Cách biển Mỹ Khê 1 km.'
         : 'Monthly-rent apartments from 12.5M VND. 1 km from My Khe Beach.',
+      images: [ogImage],
     },
     robots: { index: true, follow: true },
   }
