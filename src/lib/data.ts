@@ -19,14 +19,14 @@ export const rooms: Room[] = [
     monthlyVND: 12_500_000,
     size: 27,
     maxGuests: 2,
-    imgSrc: '/images/phong-ngu-tu-ao.jpg',
+    imgSrc: '/images/phong-ngu-cua-ban-cong.jpg',
   },
   {
     id: 3,
     monthlyVND: 13_000_000,
     size: 27,
     maxGuests: 2,
-    imgSrc: '/images/phong-ngu-ban-cong.jpg',
+    imgSrc: '/images/phong-ngu-ban-cong-sang.jpg',
   },
 ]
 

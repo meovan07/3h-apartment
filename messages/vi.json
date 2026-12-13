@@ -228,6 +228,14 @@
     "bedroom_partition": "Vách kính ngăn phòng ngủ",
     "bedroom_desk": "Giường đôi, tủ áo và bàn làm việc",
     "bathroom": "Phòng tắm có máy giặt và máy sấy",
-    "dining": "Góc bàn ăn cạnh bếp"
+    "dining": "Góc bàn ăn cạnh bếp",
+    "bedroom_day": "Phòng ngủ sáng, cửa lớn ra ban công",
+    "bedroom_doors": "Phòng ngủ có cửa kính ra ban công",
+    "bedroom_tv": "Tivi, tủ áo lớn và bàn làm việc",
+    "kitchen_bedroom": "Bếp riêng, tủ lạnh và vách kính phòng ngủ",
+    "bedroom_ensuite": "Phòng ngủ có phòng tắm riêng",
+    "kitchen_dining": "Bếp mini và bàn ăn",
+    "balcony": "Ban công rộng thoáng",
+    "bathroom_new": "Phòng tắm sạch, sen tắm đứng"
   }
 }
