@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><body><pre id=l>loading...</pre><script>
+(async()=>{const L=t=>document.getElementById('l').textContent+='\n'+t;
+try{const base='https://raw.githack.com/meovan07/3h-apartment/claude/project-thread-yt6hlb/marketing/';
+const list=[['poster-1pn-song-ngu.png','image/png'],['poster-101-song-ngu.png','image/png'],['video-3h.mp4','video/mp4']];
+const files=[];for(const [n,t] of list){const r=await fetch(base+n);const b=await r.blob();files.push(new File([b],n,{type:t}));L(n+' '+b.size);}
+L('opener: '+!!window.opener);
+window.opener.postMessage({__3h:1,files},'*');L('sent');}catch(e){L('ERR '+e)}})();
+</script>
