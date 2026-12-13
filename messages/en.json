@@ -228,6 +228,14 @@
     "bedroom_partition": "Glass partition to the bedroom",
     "bedroom_desk": "Double bed, wardrobe and desk",
     "bathroom": "Bathroom with washer and dryer",
-    "dining": "Dining corner by the kitchen"
+    "dining": "Dining corner by the kitchen",
+    "bedroom_day": "Bright bedroom opening onto the balcony",
+    "bedroom_doors": "Bedroom with glass doors to the balcony",
+    "bedroom_tv": "TV, large wardrobe and work desk",
+    "kitchen_bedroom": "Private kitchen, fridge and glass partition",
+    "bedroom_ensuite": "Bedroom with private bathroom",
+    "kitchen_dining": "Kitchenette and dining table",
+    "balcony": "Spacious, airy balcony",
+    "bathroom_new": "Clean bathroom with walk-in shower"
   }
 }

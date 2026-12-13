@@ -11,10 +11,11 @@ const BLUR_URL =
   'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/wAARCAAIAAoDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABgUE/8QAIBAAAgIBBQEBAAAAAAAAAAAAAQIDBAUSITFBUf/EABUBAQEAAAAAAAAAAAAAAAAAAAED/8QAGBEAAgMAAAAAAAAAAAAAAAAAARFBYf/aAAwDAQACEQMRAD8AjVLRWqHtlJpWuvFPxJC7jj1H0JrNiySyREMY0jkdnXpAB5u0TdDfJJJJJP/Z'
 
 const slides = [
-  { src: '/images/phong-ngu-ban-cong.jpg', alt: 'Phòng ngủ nhìn ra ban công' },
+  { src: '/images/phong-ngu-ban-cong-sang.jpg', alt: 'Phòng ngủ sáng, cửa lớn ra ban công' },
+  { src: '/images/bep-va-phong-ngu.jpg', alt: 'Bếp riêng và phòng ngủ trong căn 1 phòng ngủ' },
+  { src: '/images/phong-ngu-cua-ban-cong.jpg', alt: 'Phòng ngủ có cửa kính ra ban công' },
   { src: '/images/bep-phong-an-101.jpg', alt: 'Bếp và bàn ăn căn gia đình 101' },
-  { src: '/images/phong-ngu-tu-ao.jpg', alt: 'Phòng ngủ với tủ áo và bàn làm việc' },
-  { src: '/images/bep-mini.jpg', alt: 'Bếp mini trong căn 1 phòng ngủ' },
+  { src: '/images/phong-ngu-tv-tu-ao.jpg', alt: 'Phòng ngủ với tivi, tủ áo và bàn làm việc' },
 ]
 
 const ease = [0.22, 1, 0.36, 1] as const
