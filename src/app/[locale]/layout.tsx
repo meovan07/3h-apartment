@@ -3,6 +3,7 @@ import { Inter, Playfair_Display } from 'next/font/google'
 import { NextIntlClientProvider } from 'next-intl'
 import { getMessages, setRequestLocale } from 'next-intl/server'
 import { notFound } from 'next/navigation'
+import { Analytics } from '@vercel/analytics/next'
 import { routing } from '@/i18n/routing'
 import Nav from '@/components/Nav'
 import JsonLd from '@/components/JsonLd'
@@ -112,6 +113,7 @@ export default async function LocaleLayout({
           <Nav />
           {children}
         </NextIntlClientProvider>
+        <Analytics />
       </body>
     </html>
   )
