@@ -40,7 +40,7 @@
     "guests_count": "{count} khách",
     "units": "Phòng",
     "room1_name": "Căn gia đình 2 phòng ngủ",
-    "room1_floor": "Tầng 1 · Căn 101 · Đã có khách",
+    "room1_floor": "Tầng 1 · Căn 101 · Hiện không còn căn trống",
     "room1_desc": "Căn lớn nhất tòa nhà: 2 phòng ngủ, bếp và bàn ăn riêng, ngay cạnh garage. Phù hợp gia đình 3–4 người.",
     "room1_tags": [
       "2 phòng ngủ",
@@ -58,7 +58,7 @@
       "Điều hòa & WiFi"
     ],
     "room3_name": "Căn 1 phòng ngủ tầng cao",
-    "room3_floor": "Tầng 3–4 · Tạm ngừng nhận khách",
+    "room3_floor": "Tầng 3–4 · Hiện không còn căn trống",
     "room3_desc": "Căn 27 m² ở tầng cao, thoáng và nhiều ánh sáng, nhìn ra khu Mỹ An.",
     "room3_tags": [
       "Phòng tắm riêng",
@@ -128,7 +128,7 @@
     "note": "Giá thuê theo tháng cho mỗi căn, đầy đủ nội thất · Điện 4.000 ₫/kWh · Nước 150.000 ₫/người/tháng · Phí dịch vụ 200.000 ₫/căn/tháng (gồm dọn phòng 1 lần/tuần) · Không nhận thú cưng",
     "tier1_label": "Căn gia đình",
     "tier1_floor": "Tầng 1",
-    "tier1_units": "Căn 101 · Đã có khách",
+    "tier1_units": "Căn 101 · Hiện không còn căn trống",
     "tier1_features": [
       "2 phòng ngủ, cho 3–4 người",
       "Bếp & bàn ăn riêng",
@@ -146,7 +146,7 @@
     ],
     "tier3_label": "1 phòng ngủ tầng cao",
     "tier3_floor": "Tầng 3–4",
-    "tier3_units": "Tạm ngừng nhận khách",
+    "tier3_units": "Hiện không còn căn trống",
     "tier3_features": [
       "Căn 27 m², cho 2 người",
       "Phòng tắm riêng",
@@ -189,9 +189,9 @@
     "error": "Có lỗi xảy ra. Vui lòng gọi điện hoặc nhắn tin trực tiếp cho chúng tôi.",
     "required": "*",
     "floor_none": "Không ưu tiên",
-    "floor_1": "Tầng 1 — Căn gia đình 2 phòng ngủ · Đã có khách",
+    "floor_1": "Tầng 1 — Căn gia đình 2 phòng ngủ · Hiện không còn căn trống",
     "floor_2": "Tầng 2 — Căn 1 phòng ngủ",
-    "floor_3": "Tầng 3–4 — Căn 1 phòng ngủ",
+    "floor_3": "Tầng 3–4 — Căn 1 phòng ngủ · Hiện không còn căn trống",
     "avail_checking": "Đang kiểm tra phòng trống…",
     "avail_free": "Còn {count} căn trống từ ngày này",
     "avail_full": "Hiện đã kín căn từ ngày này. Bạn vẫn có thể gửi yêu cầu, chúng tôi sẽ báo lại khi có căn trống.",
