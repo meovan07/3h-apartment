@@ -12,7 +12,7 @@ export default function Footer() {
   }
 
   return (
-    <footer className="border-t border-ink/10 bg-surface">
+    <footer className="border-t border-ink/10 bg-[#073f37]">
       <div className="max-w-screen-2xl mx-auto px-6 md:px-12 py-10 flex flex-col md:flex-row justify-between items-center gap-6 md:gap-0">
         <Logo />
 
@@ -21,14 +21,14 @@ export default function Footer() {
             <button
               key={id}
               onClick={() => scrollTo(id)}
-              className="text-[11px] font-medium text-muted hover:text-ink transition-colors duration-200"
+              className="text-[11px] font-medium text-cream hover:text-gold-lt transition-colors duration-200"
             >
               {t(id)}
             </button>
           ))}
         </nav>
 
-        <p className="text-[11px] text-muted text-center md:text-right">
+        <p className="text-[11px] text-cream text-center md:text-right">
           {tFooter('copyright')}
         </p>
       </div>

@@ -46,7 +46,7 @@ export default function CityBanner() {
             className="mb-5 font-serif text-[44px] font-normal leading-tight text-cream md:text-[58px] lg:text-[68px]"
           >
             {t('title')}{' '}
-            <em className="italic text-gold">{t('titleAccent')}</em>
+            <em className="italic text-gold-lt">{t('titleAccent')}</em>
           </motion.h2>
 
           <motion.p

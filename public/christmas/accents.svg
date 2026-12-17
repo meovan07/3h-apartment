@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 112">
+  <!-- The strand rises from the left edge to the top of the gallery. -->
+  <path d="M-2 65Q142 66 252 -2" fill="none" stroke="#10483c" stroke-width="2"/>
+  <g stroke="#96611c" stroke-width="1.4">
+    <path d="M19 65v10M53 62v17M90 57v9M129 48v12M167 37v10M202 25v8M231 10v9"/>
+  </g>
+  <defs>
+    <path id="spark" fill="#e4a027" d="M0 -13Q1 -1 10 0Q1 1 0 13Q-1 1 -10 0Q-1 -1 0 -13"/>
+    <g id="ball">
+      <rect x="-4" y="-16" width="8" height="6" fill="#c08627"/>
+      <circle r="13" fill="currentColor"/>
+      <path d="M-12 -2l6 5 6-5 6 5 6-5" stroke="#ffeed4" stroke-width="2" fill="none"/>
+      <path d="M-8 -5l3 -3" stroke="#fff" opacity=".65" stroke-width="2"/>
+    </g>
+  </defs>
+  <use href="#spark" x="19" y="87"/>
+  <use href="#ball" x="53" y="94" color="#c72e23"/>
+  <use href="#spark" x="90" y="79"/>
+  <use href="#ball" x="129" y="75" color="#056157"/>
+  <use href="#spark" x="167" y="60"/>
+  <use href="#ball" x="202" y="48" color="#c72e23"/>
+  <use href="#spark" x="231" y="32"/>
+</svg>
