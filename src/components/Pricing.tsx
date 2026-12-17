@@ -1,6 +1,6 @@
 'use client'
 
-import { canBookTier } from '@/lib/booking'
+import { useBooking } from './BookingProvider'
 import { motion } from 'framer-motion'
 import { Check } from 'lucide-react'
 import { pricingTiers } from '@/lib/data'
@@ -8,12 +8,13 @@ import { formatVND } from '@/lib/utils'
 import { useTranslations } from 'next-intl'
 
 export default function Pricing() {
+  const { tier: getTier } = useBooking()
   const t = useTranslations('pricing')
 
   const tierTranslations = {
-    1: { label: t('tier1_label'), floor: t('tier1_floor'), units: t('tier1_units'), features: t.raw('tier1_features') as string[] },
-    2: { label: t('tier2_label'), floor: t('tier2_floor'), units: t('tier2_units'), features: t.raw('tier2_features') as string[] },
-    3: { label: t('tier3_label'), floor: t('tier3_floor'), units: t('tier3_units'), features: t.raw('tier3_features') as string[] },
+    1: { label: t('tier1_label'), floor: t('tier1_floor'), features: t.raw('tier1_features') as string[] },
+    2: { label: t('tier2_label'), floor: t('tier2_floor'), features: t.raw('tier2_features') as string[] },
+    3: { label: t('tier3_label'), floor: t('tier3_floor'), features: t.raw('tier3_features') as string[] },
   }
 
   return (
@@ -38,7 +39,8 @@ export default function Pricing() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 border border-ink/12 rounded-2xl overflow-hidden">
           {pricingTiers.map((tier, i) => {
-            const { label, floor, units, features } = tierTranslations[tier.id as 1 | 2 | 3]
+            const availability = getTier(tier.id)
+            const { label, floor, features } = tierTranslations[tier.id as 1 | 2 | 3]
 
             return (
               <motion.div
@@ -68,7 +70,7 @@ export default function Pricing() {
                   <span className="text-[10px] tracking-[2px] uppercase font-semibold text-gold">
                     {label}
                   </span>
-                  <p className="text-[12px] mt-1 text-muted">{floor} · {units}</p>
+                  <p className="text-[12px] mt-1 text-muted">{floor} · {availability.label}</p>
                 </div>
 
                 <div className="mt-5 mb-6">
@@ -87,7 +89,7 @@ export default function Pricing() {
                   ))}
                 </ul>
 
-                {canBookTier(tier.id) && (
+                {availability.bookable && (
                   <button
                     onClick={() =>
                       document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })
