@@ -1,29 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 68">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 76">
   <defs>
-    <path id="star" fill="#dc9826" d="M0 -14Q1 -1 10 0Q1 1 0 14Q-1 1 -10 0Q-1 -1 0 -14"/>
-    <path id="ice" d="M0 0V-25 M-6 -20L0 -14L6 -20"/>
+    <g id="cord" fill="none" stroke="#17564a" stroke-width="1.6">
+      <path d="M4 -2Q140 58 276 -2"/>
+      <path d="M29 8v9m32 1v11m38 -4v9m41 -6v10m41 -13v9m38 -16v11m32 -21v9"/>
+    </g>
+    <path id="star" fill="#e8a331" d="M0 0Q1 12 10 13Q1 14 0 26Q-1 14 -10 13Q-1 12 0 0"/>
+    <g id="ball">
+      <path stroke="#bd882e" stroke-width="6" d="M0 0v6"/>
+      <circle cy="15" r="11" fill="currentColor"/>
+      <path d="M-10 13l5 4 5-4 5 4 5-4" fill="none" stroke="#fff1c6" stroke-width="2"/>
+    </g>
+    <g id="gift">
+      <path fill="currentColor" d="M-13 9h26v20h-26zM-15 6h30v6h-30z"/>
+      <path stroke="#ffbe46" stroke-width="3" fill="none" d="M0 29V7C-22 6 -6 -9 0 7C9 -8 19 6 0 7M-14 10H14"/>
+    </g>
+    <g id="candy" transform="translate(0 3) rotate(22)" fill="none" stroke-width="7">
+      <path id="hook" d="M6 28V5a7 7 0 0 0 -14 0"/>
+      <use href="#hook" stroke="#c53526" stroke-linecap="round"/>
+      <use href="#hook" stroke="#fff" stroke-dasharray="4 4"/>
+    </g>
+    <g id="flake" transform="translate(0 15)" stroke="#047160" stroke-width="2" stroke-linecap="round" fill="none">
+      <path id="ray" d="M0 0V-14M-4 -11L0 -7L4 -11"/>
+      <use href="#ray" transform="rotate(60)"/><use href="#ray" transform="rotate(120)"/>
+      <use href="#ray" transform="rotate(180)"/><use href="#ray" transform="rotate(240)"/><use href="#ray" transform="rotate(300)"/>
+    </g>
+    <g id="ends">
+      <use href="#cord"/>
+      <use href="#star" x="29" y="17"/><use href="#star" x="251" y="17"/>
+      <circle cx="80" cy="22" r="3" fill="#c53526"/><circle cx="200" cy="22" r="3" fill="#c53526"/>
+    </g>
   </defs>
-  <g transform="translate(40 37) rotate(10)">
-    <rect x="-20" y="-9" width="40" height="31" rx="2" fill="#b82b20"/>
-    <path fill="#dc4425" d="M-23 -15H23V-5H-23Z"/>
-    <path stroke="#ffbc41" stroke-width="5" fill="none" d="M0 22V-15C-32 -19 -10 -38 0 -15C15 -38 29 -15 0 -15"/>
+  <g color="#b92f22">
+    <use href="#ends"/>
+    <use href="#ball" x="61" y="29" color="#08715e"/><use href="#star" x="99" y="34"/>
+    <use href="#gift" x="140" y="38"/>
+    <use href="#star" x="181" y="34"/><use href="#ball" x="219" y="29" color="#08715e"/>
   </g>
-  <use href="#star" x="72" y="20"/>
-  <g transform="translate(129 33)">
-    <use href="#star" transform="scale(1.9)"/>
-    <use href="#star" transform="translate(-23 8) scale(.85)"/>
-    <use href="#star" transform="translate(24 -10) scale(.7)"/>
-    <circle cx="-20" cy="-14" r="3" fill="#b52a24"/>
-    <circle cx="19" cy="14" r="4" fill="#087061"/>
+  <g transform="translate(280)" color="#bd3024">
+    <use href="#ends"/>
+    <use href="#ball" x="61" y="29"/><use href="#flake" x="99" y="34"/>
+    <use href="#star" transform="translate(140 38) scale(1.35)"/>
+    <use href="#flake" x="181" y="34"/><use href="#ball" x="219" y="29"/>
   </g>
-  <g transform="translate(209 33) rotate(26)" fill="none" stroke-width="11" stroke-linecap="round">
-    <g stroke="#be3023"><path id="cane" d="M12 26V-12a12 12 0 0 0 -24 0"/></g>
-    <use href="#cane" stroke="#fff" stroke-dasharray="6 7" stroke-linecap="butt"/>
+  <g transform="translate(560)" color="#006652">
+    <use href="#ends"/>
+    <use href="#candy" x="61" y="29"/><use href="#ball" x="99" y="34"/>
+    <use href="#candy" x="140" y="38"/>
+    <use href="#ball" x="181" y="34"/><use href="#candy" x="219" y="29"/>
   </g>
-  <use href="#star" x="244" y="37"/>
-  <g transform="translate(294 34) rotate(15)" stroke="#087061" stroke-width="3" stroke-linecap="round" fill="none">
-    <use href="#ice"/><use href="#ice" transform="rotate(60)"/><use href="#ice" transform="rotate(120)"/>
-    <use href="#ice" transform="rotate(180)"/><use href="#ice" transform="rotate(240)"/><use href="#ice" transform="rotate(300)"/>
+  <g transform="translate(840)" color="#ba3025">
+    <use href="#ends"/>
+    <use href="#flake" x="61" y="29"/><use href="#ball" x="99" y="34"/>
+    <use href="#flake" x="140" y="38"/>
+    <use href="#ball" x="181" y="34"/><use href="#flake" x="219" y="29"/>
   </g>
-  <use href="#star" x="325" y="18"/>
 </svg>

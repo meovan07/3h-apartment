@@ -38,19 +38,19 @@ body {
   content: '';
   position: absolute;
   pointer-events: none;
-  top: 6px;
+  top: 0;
   right: 4%;
-  width: 86px;
-  height: 68px;
+  width: clamp(174px, 22vw, 280px);
+  aspect-ratio: 280 / 76;
   background: url('/christmas/accents.svg') 0 0 / 400% 100% no-repeat;
 }
 #gallery::before {
   background-position: 33.333% 0;
-  left: 7%;
+  left: 4%;
 }
 #amenities::before {
   background-position: 66.667% 0;
-  right: 10%;
+  right: 4%;
 }
 #pricing::before {
   background-position: 100% 0;
