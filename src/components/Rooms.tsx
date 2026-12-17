@@ -1,6 +1,6 @@
 'use client'
 
-import { canBookTier } from '@/lib/booking'
+import { useBooking } from './BookingProvider'
 import Image from 'next/image'
 import { motion } from 'framer-motion'
 import { rooms } from '@/lib/data'
@@ -26,6 +26,8 @@ function RoomCard({
   translations: RoomTranslations
   t: ReturnType<typeof useTranslations>
 }) {
+  const { tier } = useBooking()
+  const availability = tier(room.id)
   const { name, floor, desc, tags } = translations
 
   return (
@@ -47,7 +49,7 @@ function RoomCard({
           blurDataURL={BLUR_URL}
         />
         <span className="absolute left-3 top-3 bg-ink/70 text-cream text-[9px] tracking-[1.5px] uppercase font-medium px-2.5 py-1 backdrop-blur-sm">
-          {floor}
+          {floor} · {availability.label}
         </span>
       </div>
 
@@ -94,7 +96,7 @@ function RoomCard({
 
         {/* CTA */}
         <div className="mt-auto pt-2">
-          {canBookTier(room.id) && (
+          {availability.bookable && (
             <button
               onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
               className="flex items-center gap-2 bg-ink text-cream text-[11px] font-semibold tracking-wide px-6 py-3 rounded-lg hover:bg-gold transition-colors duration-300 w-full justify-center"

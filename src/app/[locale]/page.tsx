@@ -1,3 +1,4 @@
+import { BookingProvider } from '@/components/BookingProvider'
 import { setRequestLocale } from 'next-intl/server'
 import { routing } from '@/i18n/routing'
 import Hero from '@/components/Hero'
@@ -24,15 +25,17 @@ export default async function Home({
 
   return (
     <main>
-      <Hero />
-      <Stats />
-      <Rooms />
-      <Gallery />
-      <Amenities />
-      <Pricing />
-      <CityBanner />
-      <Location />
-      <Footer />
+      <BookingProvider>
+        <Hero />
+        <Stats />
+        <Rooms />
+        <Gallery />
+        <Amenities />
+        <Pricing />
+        <CityBanner />
+        <Location />
+        <Footer />
+      </BookingProvider>
     </main>
   )
 }
