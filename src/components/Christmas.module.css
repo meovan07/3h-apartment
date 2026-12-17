@@ -73,16 +73,17 @@
   }
 }
 .trail {
-  position: absolute;
-  inset: auto 0 -10px;
-  height: 112px;
+  position: relative;
+  height: 38px;
   pointer-events: none;
+  grid-column: 1/-1;
+  grid-row: 2;
 }
 .trail:before,
 .walker {
   position: absolute;
   width: 100%;
-  height: 100%;
+  height: 112px;
   bottom: 0;
 }
 .trail:before {
@@ -96,12 +97,14 @@
     width: 68px;
   }
 }
-@media (max-width: 960px) {
+@media (max-width: 767px) {
   .trail {
+    height: 34px;
+  }
+  .walker,
+  .trail:before {
     height: 83px;
   }
-}
-@media (max-width: 767px) {
   .hero:after {
     width: 95px;
   }
