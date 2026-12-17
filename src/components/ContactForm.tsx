@@ -1,5 +1,6 @@
 'use client'
 
+import { canBookTier } from '@/lib/booking'
 import { useEffect, useState, useTransition } from 'react'
 import { Send, CheckCircle, AlertCircle, ChevronDown } from 'lucide-react'
 import { useTranslations } from 'next-intl'
@@ -54,7 +55,7 @@ export default function ContactForm() {
     return () => ctrl.abort()
   }, [form.checkIn, checkOut])
 
-  const floorOptions = [t('floor_none'), t('floor_1'), t('floor_2'), t('floor_3')]
+  const floorTiers = [1, 2, 3] as const
 
   const set =
     (k: keyof typeof form) =>
@@ -165,9 +166,15 @@ export default function ContactForm() {
         <label className={labelClass}>{t('floor')}</label>
         <div className="relative">
           <select value={form.floor} onChange={set('floor')} className={`${inputClass} appearance-none pr-7 cursor-pointer`}>
-            {floorOptions.map((o) => (
-              <option key={o} value={o} disabled={o === t('floor_1')}>{o}</option>
-            ))}
+            <option value="">{t('floor_none')}</option>
+            {floorTiers.map((id) => {
+              const label = t(`floor_${id}`)
+              return (
+                <option key={id} value={label} disabled={!canBookTier(id)}>
+                  {label}
+                </option>
+              )
+            })}
           </select>
           <ChevronDown size={13} strokeWidth={1.25} className="absolute right-1 top-1/2 -translate-y-1/2 text-muted pointer-events-none" />
         </div>

@@ -1,5 +1,6 @@
 'use client'
 
+import { canBookTier } from '@/lib/booking'
 import { motion } from 'framer-motion'
 import { Check } from 'lucide-react'
 import { pricingTiers } from '@/lib/data'
@@ -86,7 +87,7 @@ export default function Pricing() {
                   ))}
                 </ul>
 
-                {tier.id !== 1 && (
+                {canBookTier(tier.id) && (
                   <button
                     onClick={() =>
                       document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })
