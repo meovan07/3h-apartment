@@ -7,8 +7,8 @@ html {
 }
 
 body {
-  background-color: #FFFDF9;
-  color: #2b2420;
+  background-color: #fff8e9;
+  color: #09473c;
   font-family: var(--font-inter), system-ui, sans-serif;
   font-weight: 400;
   -webkit-font-smoothing: antialiased;
@@ -22,11 +22,36 @@ body {
   background: #f7f1e8;
 }
 ::-webkit-scrollbar-thumb {
-  background: #9a6f3c;
+  background: #b32b22;
   border-radius: 2px;
 }
 
 ::selection {
-  background-color: #9a6f3c;
-  color: #FFFDF9;
+  background-color: #b32b22;
+  color: #fff8e9;
+}
+
+:is(#rooms, #gallery, #amenities, #pricing) {
+  position: relative;
+}
+:is(#rooms, #gallery, #amenities, #pricing)::before {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  top: 6px;
+  right: 4%;
+  width: 86px;
+  height: 68px;
+  background: url('/christmas/accents.svg') 0 0 / 400% 100% no-repeat;
+}
+#gallery::before {
+  background-position: 33.333% 0;
+  left: 7%;
+}
+#amenities::before {
+  background-position: 66.667% 0;
+  right: 10%;
+}
+#pricing::before {
+  background-position: 100% 0;
 }

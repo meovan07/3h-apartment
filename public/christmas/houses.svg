@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1180 0 180 112">
+<style>@media(prefers-reduced-motion:no-preference){.lamp{animation:lit 1.3s ease-in-out infinite alternate}}@keyframes lit{from{opacity:.14}to{opacity:1}}</style><defs>
+<radialGradient id="light">
+<stop stop-color="#fffad5">
+</stop>
+<stop offset=".38" stop-color="#ffe765" stop-opacity=".69">
+</stop>
+<stop offset="1" stop-color="#ffac22" stop-opacity="0">
+</stop>
+</radialGradient>
+</defs>
+<g transform="translate(1205 95) scale(0.62)">
+<path stroke="#a64a29" stroke-width="5" d="M0 0V-19">
+</path>
+<path fill="#007b72" d="M-22 -11L2 -84L22 -17Z">
+</path>
+<path fill="#014b42" d="M2 -84L22 -17L1 -14Z">
+</path>
+<path fill="#ffefca" d="M2 -84L-7 -56L1 -62L8 -57Z">
+</path>
+<path stroke="#ffca50" stroke-width="2" d="M2 -93V-75M-6 -84H10M-4 -90L8 -78M-4 -78L8 -90">
+</path>
+</g>
+<g transform="translate(1343 95) scale(0.74)">
+<path stroke="#a64a29" stroke-width="5" d="M0 0V-19">
+</path>
+<path fill="#007b72" d="M-22 -11L2 -84L22 -17Z">
+</path>
+<path fill="#014b42" d="M2 -84L22 -17L1 -14Z">
+</path>
+<path fill="#ffefca" d="M2 -84L-7 -56L1 -62L8 -57Z">
+</path>
+<path stroke="#ffca50" stroke-width="2" d="M2 -93V-75M-6 -84H10M-4 -90L8 -78M-4 -78L8 -90">
+</path>
+</g>
+<g transform="translate(1230 51)">
+<rect width="38" height="43" x="-19" fill="#00867c">
+</rect>
+<path fill="#00867c" d="M-21 1L0 -16L21 1Z">
+</path>
+<path stroke="#ffefd0" fill="none" stroke-width="5" d="M-23 1L0 -17L23 1">
+</path>
+<rect x="-5" y="28" width="10" height="15" fill="#15453b">
+</rect>
+<g class="lamp" transform="translate(-12 5)" style="animation-delay:-0.0s">
+<rect width="8" height="10" fill="#fff2a6">
+</rect>
+<circle cx="4" cy="5" r="15" fill="url(#light)">
+</circle>
+</g>
+<g class="lamp" transform="translate(4 5)" style="animation-delay:-0.37s">
+<rect width="8" height="10" fill="#fff2a6">
+</rect>
+<circle cx="4" cy="5" r="15" fill="url(#light)">
+</circle>
+</g>
+</g>
+<g transform="translate(1272 24)">
+<rect width="38" height="70" x="-19" fill="#c0341f">
+</rect>
+<path fill="#c0341f" d="M-21 1L0 -16L21 1Z">
+</path>
+<path stroke="#ffefd0" fill="none" stroke-width="5" d="M-23 1L0 -17L23 1">
+</path>
+<rect x="-5" y="55" width="10" height="15" fill="#15453b">
+</rect>
+<g class="lamp" transform="translate(-12 5)" style="animation-delay:-0.74s">
+<rect width="8" height="10" fill="#fff2a6">
+</rect>
+<circle cx="4" cy="5" r="15" fill="url(#light)">
+</circle>
+</g>
+<g class="lamp" transform="translate(4 5)" style="animation-delay:-1.1099999999999999s">
+<rect width="8" height="10" fill="#fff2a6">
+</rect>
+<circle cx="4" cy="5" r="15" fill="url(#light)">
+</circle>
+</g>
+<g class="lamp" transform="translate(-12 19)" style="animation-delay:-1.48s">
+<rect width="8" height="10" fill="#fff2a6">
+</rect>
+<circle cx="4" cy="5" r="15" fill="url(#light)">
+</circle>
+</g>
+<g class="lamp" transform="translate(4 19)" style="animation-delay:-1.85s">
+<rect width="8" height="10" fill="#fff2a6">
+</rect>
+<circle cx="4" cy="5" r="15" fill="url(#light)">
+</circle>
+</g>
+<g class="lamp" transform="translate(-12 33)" style="animation-delay:-2.2199999999999998s">
+<rect width="8" height="10" fill="#fff2a6">
+</rect>
+<circle cx="4" cy="5" r="15" fill="url(#light)">
+</circle>
+</g>
+<g class="lamp" transform="translate(4 33)" style="animation-delay:-2.59s">
+<rect width="8" height="10" fill="#fff2a6">
+</rect>
+<circle cx="4" cy="5" r="15" fill="url(#light)">
+</circle>
+</g>
+</g>
+<g transform="translate(1312 60)">
+<rect width="38" height="34" x="-19" fill="#e16032">
+</rect>
+<path fill="#e16032" d="M-21 1L0 -16L21 1Z">
+</path>
+<path stroke="#ffefd0" fill="none" stroke-width="5" d="M-23 1L0 -17L23 1">
+</path>
+<rect x="-5" y="19" width="10" height="15" fill="#15453b">
+</rect>
+<g class="lamp" transform="translate(-12 5)" style="animation-delay:-2.96s">
+<rect width="8" height="10" fill="#fff2a6">
+</rect>
+<circle cx="4" cy="5" r="15" fill="url(#light)">
+</circle>
+</g>
+<g class="lamp" transform="translate(4 5)" style="animation-delay:-3.33s">
+<rect width="8" height="10" fill="#fff2a6">
+</rect>
+<circle cx="4" cy="5" r="15" fill="url(#light)">
+</circle>
+</g>
+</g>
+</svg>

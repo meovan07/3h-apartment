@@ -1,6 +1,8 @@
 'use client'
 
 import { useState, useEffect, useRef } from 'react'
+import { ChristmasTrail, Snowfall } from './Christmas'
+import styles from './Christmas.module.css'
 import Image from 'next/image'
 import { motion } from 'framer-motion'
 import { MapPin, ArrowRight } from 'lucide-react'
@@ -61,7 +63,7 @@ export default function Hero() {
   }
 
   return (
-    <section id="hero" className="pt-16">
+    <section id="hero" className={styles.hero}>
       <div className="grid grid-cols-1 md:grid-cols-[55%_45%] min-h-[680px]">
 
         {/* Left — auto-sliding photo with swipe support */}
@@ -90,8 +92,10 @@ export default function Hero() {
           ))}
           <div className="absolute inset-0 bg-gradient-to-t from-dark/70 via-dark/5 to-transparent pointer-events-none" />
 
+          <Snowfall />
+
           {/* Dot indicators */}
-          <div className="absolute bottom-5 left-0 right-0 flex justify-center gap-1.5 pointer-events-none">
+          <div className="absolute bottom-11 md:bottom-14 left-0 right-0 flex justify-center gap-1.5 pointer-events-none">
             {slides.map((_, i) => (
               <span
                 key={i}
@@ -103,13 +107,15 @@ export default function Hero() {
           </div>
 
           {/* Location label */}
-          <div className="absolute bottom-12 left-6 flex items-center gap-1.5 text-cream/60 pointer-events-none">
+          <div className="absolute bottom-[66px] md:bottom-20 left-6 flex items-center gap-1.5 text-cream/60 pointer-events-none">
             <MapPin size={11} strokeWidth={1.5} />
             <span className="text-[10px] tracking-[2px] uppercase font-medium">
               K63/1 Chế Lan Viên, Đà Nẵng
             </span>
           </div>
         </div>
+
+        <ChristmasTrail />
 
         {/* Right — editorial content */}
         <div className="flex flex-col justify-between bg-cream px-8 md:px-12 py-10 md:py-14">

@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 95">
+<style>@keyframes glowbulb{to{opacity:.42}}@media(prefers-reduced-motion:reduce){ellipse{animation:none!important}}</style><path d="M0 4Q185 105 375 5Q560 105 750 4" fill="none" stroke="#154239" stroke-width="2">
+</path>
+<g transform="translate(18 14.139) rotate(-18.08)">
+<path stroke="#123e34" stroke-width="4" d="M0 0V6">
+</path>
+<ellipse cy="11" rx="4" ry="6" style="filter:drop-shadow(0 0 5px #ffe683);animation:glowbulb 1.4s 0s alternate infinite" fill="#fffbbb">
+</ellipse>
+</g>
+<g transform="translate(55 30.031) rotate(-14.133)">
+<path stroke="#123e34" stroke-width="4" d="M0 0V6">
+</path>
+<ellipse cy="11" rx="4" ry="6" style="filter:drop-shadow(0 0 5px #ffe683);animation:glowbulb 1.4s -0.63s alternate infinite" fill="#ff5034">
+</ellipse>
+</g>
+<g transform="translate(92 42.028) rotate(-10.186)">
+<path stroke="#123e34" stroke-width="4" d="M0 0V6">
+</path>
+<ellipse cy="11" rx="4" ry="6" style="filter:drop-shadow(0 0 5px #ffe683);animation:glowbulb 1.4s -1.26s alternate infinite" fill="#ffcb38">
+</ellipse>
+</g>
+<g transform="translate(129 50.132) rotate(-6.240)">
+<path stroke="#123e34" stroke-width="4" d="M0 0V6">
+</path>
+<ellipse cy="11" rx="4" ry="6" style="filter:drop-shadow(0 0 5px #ffe683);animation:glowbulb 1.4s -1.890s alternate infinite" fill="#fffde0">
+</ellipse>
+</g>
+<g transform="translate(166 54.342) rotate(-2.293)">
+<path stroke="#123e34" stroke-width="4" d="M0 0V6">
+</path>
+<ellipse cy="11" rx="4" ry="6" style="filter:drop-shadow(0 0 5px #ffe683);animation:glowbulb 1.4s -2.52s alternate infinite" fill="#fffbbb">
+</ellipse>
+</g>
+<g transform="translate(203 54.658) rotate(1.653)">
+<path stroke="#123e34" stroke-width="4" d="M0 0V6">
+</path>
+<ellipse cy="11" rx="4" ry="6" style="filter:drop-shadow(0 0 5px #ffe683);animation:glowbulb 1.4s -3.15s alternate infinite" fill="#ff5034">
+</ellipse>
+</g>
+<g transform="translate(240 51.08) rotate(5.600)">
+<path stroke="#123e34" stroke-width="4" d="M0 0V6">
+</path>
+<ellipse cy="11" rx="4" ry="6" style="filter:drop-shadow(0 0 5px #ffe683);animation:glowbulb 1.4s -3.780s alternate infinite" fill="#ffcb38">
+</ellipse>
+</g>
+<g transform="translate(277 43.607) rotate(9.546)">
+<path stroke="#123e34" stroke-width="4" d="M0 0V6">
+</path>
+<ellipse cy="11" rx="4" ry="6" style="filter:drop-shadow(0 0 5px #ffe683);animation:glowbulb 1.4s -4.41s alternate infinite" fill="#fffde0">
+</ellipse>
+</g>
+<g transform="translate(314 32.241) rotate(13.493)">
+<path stroke="#123e34" stroke-width="4" d="M0 0V6">
+</path>
+<ellipse cy="11" rx="4" ry="6" style="filter:drop-shadow(0 0 5px #ffe683);animation:glowbulb 1.4s -5.04s alternate infinite" fill="#fffbbb">
+</ellipse>
+</g>
+<g transform="translate(351 16.980) rotate(17.440)">
+<path stroke="#123e34" stroke-width="4" d="M0 0V6">
+</path>
+<ellipse cy="11" rx="4" ry="6" style="filter:drop-shadow(0 0 5px #ffe683);animation:glowbulb 1.4s -5.67s alternate infinite" fill="#ff5034">
+</ellipse>
+</g>
+<g transform="translate(388 11.692) rotate(-18.613)">
+<path stroke="#123e34" stroke-width="4" d="M0 0V6">
+</path>
+<ellipse cy="11" rx="4" ry="6" style="filter:drop-shadow(0 0 5px #ffe683);animation:glowbulb 1.4s -6.3s alternate infinite" fill="#ffcb38">
+</ellipse>
+</g>
+<g transform="translate(425 28.111) rotate(-14.666)">
+<path stroke="#123e34" stroke-width="4" d="M0 0V6">
+</path>
+<ellipse cy="11" rx="4" ry="6" style="filter:drop-shadow(0 0 5px #ffe683);animation:glowbulb 1.4s -6.93s alternate infinite" fill="#fffde0">
+</ellipse>
+</g>
+<g transform="translate(462 40.635) rotate(-10.719)">
+<path stroke="#123e34" stroke-width="4" d="M0 0V6">
+</path>
+<ellipse cy="11" rx="4" ry="6" style="filter:drop-shadow(0 0 5px #ffe683);animation:glowbulb 1.4s -7.560s alternate infinite" fill="#fffbbb">
+</ellipse>
+</g>
+<g transform="translate(499 49.265) rotate(-6.773)">
+<path stroke="#123e34" stroke-width="4" d="M0 0V6">
+</path>
+<ellipse cy="11" rx="4" ry="6" style="filter:drop-shadow(0 0 5px #ffe683);animation:glowbulb 1.4s -8.19s alternate infinite" fill="#ff5034">
+</ellipse>
+</g>
+<g transform="translate(536 54.001) rotate(-2.826)">
+<path stroke="#123e34" stroke-width="4" d="M0 0V6">
+</path>
+<ellipse cy="11" rx="4" ry="6" style="filter:drop-shadow(0 0 5px #ffe683);animation:glowbulb 1.4s -8.82s alternate infinite" fill="#ffcb38">
+</ellipse>
+</g>
+<g transform="translate(573 54.843) rotate(1.120)">
+<path stroke="#123e34" stroke-width="4" d="M0 0V6">
+</path>
+<ellipse cy="11" rx="4" ry="6" style="filter:drop-shadow(0 0 5px #ffe683);animation:glowbulb 1.4s -9.45s alternate infinite" fill="#fffde0">
+</ellipse>
+</g>
+<g transform="translate(610 51.791) rotate(5.066)">
+<path stroke="#123e34" stroke-width="4" d="M0 0V6">
+</path>
+<ellipse cy="11" rx="4" ry="6" style="filter:drop-shadow(0 0 5px #ffe683);animation:glowbulb 1.4s -10.08s alternate infinite" fill="#fffbbb">
+</ellipse>
+</g>
+<g transform="translate(647 44.844) rotate(9.013)">
+<path stroke="#123e34" stroke-width="4" d="M0 0V6">
+</path>
+<ellipse cy="11" rx="4" ry="6" style="filter:drop-shadow(0 0 5px #ffe683);animation:glowbulb 1.4s -10.71s alternate infinite" fill="#ff5034">
+</ellipse>
+</g>
+<g transform="translate(684 34.004) rotate(12.96)">
+<path stroke="#123e34" stroke-width="4" d="M0 0V6">
+</path>
+<ellipse cy="11" rx="4" ry="6" style="filter:drop-shadow(0 0 5px #ffe683);animation:glowbulb 1.4s -11.34s alternate infinite" fill="#ffcb38">
+</ellipse>
+</g>
+<g transform="translate(721 19.270) rotate(16.906)">
+<path stroke="#123e34" stroke-width="4" d="M0 0V6">
+</path>
+<ellipse cy="11" rx="4" ry="6" style="filter:drop-shadow(0 0 5px #ffe683);animation:glowbulb 1.4s -11.97s alternate infinite" fill="#fffde0">
+</ellipse>
+</g>
+</svg>

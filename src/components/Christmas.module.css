@@ -1,0 +1,116 @@
+.mark {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: #fff2d3;
+}
+.mark:before,
+.mark:after {
+  content: '';
+  position: absolute;
+}
+.mark:before {
+  top: -13px;
+  left: -8px;
+  width: 30px;
+  height: 18px;
+  transform: rotate(-17deg);
+  background: linear-gradient(#db341d 72%, #ffedce 72%);
+  clip-path: polygon(0 0, 77% 20%, 100% 100%, 6% 100%, 27% 31%);
+}
+.mark:after {
+  top: -10px;
+  left: -12px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ffe6bc;
+}
+.hero {
+  position: relative;
+  padding-top: 64px;
+}
+.hero:after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  right: 1%;
+  top: 64px;
+  width: clamp(100px, 10vw, 170px);
+  aspect-ratio: 140/128;
+  background: url('/christmas/baubles.svg') center/contain no-repeat;
+}
+.snow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: url('/christmas/festoon.svg') top center/100% auto no-repeat;
+}
+.snow:before {
+  content: '';
+  position: absolute;
+  width: 16%;
+  aspect-ratio: 165/150;
+  transform: scaleX(-1);
+  background: url('/christmas/twig.svg') center/contain no-repeat;
+}
+.snow i {
+  position: absolute;
+  top: -12px;
+  border-radius: 100%;
+  background: #fffbea;
+  aspect-ratio: 1;
+  opacity: 0.8;
+  box-shadow: 0 0 5px #fffbdb;
+  animation: drift linear infinite;
+}
+@keyframes drift {
+  to {
+    transform: translate(25px, 900px);
+  }
+}
+.trail {
+  position: relative;
+  height: 38px;
+  pointer-events: none;
+  grid-column: 1/-1;
+  grid-row: 2;
+}
+.trail:before,
+.walker {
+  position: absolute;
+  width: 100%;
+  height: 112px;
+  bottom: 0;
+}
+.trail:before {
+  content: '';
+  background:
+    url('/christmas/trees.svg') left bottom/auto 100% no-repeat,
+    url('/christmas/houses.svg') right bottom/auto 100% no-repeat;
+}
+@media (max-width: 1120px) {
+  .hero:after {
+    width: 68px;
+  }
+}
+@media (max-width: 767px) {
+  .trail {
+    height: 34px;
+  }
+  .walker,
+  .trail:before {
+    height: 83px;
+  }
+  .hero:after {
+    width: 95px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .snow i {
+    display: none;
+  }
+}
