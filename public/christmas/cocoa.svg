@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 186 80">
+  <ellipse fill="#d8b675" opacity=".33" cx="99" cy="71" rx="82" ry="4"/>
+  <path stroke="#ac2b1c" stroke-width="6" fill="none" d="M111 40Q139 31 128 52Q122 60 110 59"/>
+  <path fill="#c63724" d="M67 33H117L112 64Q111 71 104 71H80Q73 71 72 64Z"/>
+  <ellipse cx="92" cy="33" rx="25" ry="5" fill="#fff1c5"/>
+  <ellipse cx="92" cy="34" rx="21" ry="3" fill="#6a3220"/>
+  <path stroke="#fff6da" fill="none" stroke-width="2" d="M92 42v21M82 52h20M85 45l14 14m0 -14L85 59"/>
+  <path stroke="#ad7344" stroke-linecap="round" fill="none" stroke-width="2" d="M91 25c7 -9 -10 -9 -1 -19M102 23c6 -6 -6 -7 0 -12"/>
+  <g transform="translate(77 34) rotate(-24)" fill="none" stroke-width="7">
+    <path id="hook" d="M0 0V-22a8 8 0 0 0 -16 0"/>
+    <use href="#hook" stroke="#c32f21" stroke-linecap="round"/>
+    <use href="#hook" stroke="#fff" stroke-dasharray="4 5"/>
+  </g>
+  <g transform="translate(53 54) rotate(-16)">
+    <path fill="#c77a35" d="M0 -19L6 -7L20 -6L10 4L13 18L0 11L-13 18L-10 4L-20 -6L-6 -7Z"/>
+    <path fill="none" stroke="#fff2ca" stroke-width="2" d="M0 -11L4 -3L12 -3L6 3L8 11L0 6L-8 11L-6 3L-12 -3L-4 -3Z"/>
+  </g>
+  <path fill="#05614b" d="M130 65Q130 43 154 44Q149 59 130 65M132 66Q159 50 174 64Q151 73 132 66"/>
+  <g fill="#bd2722"><circle cx="128" cy="62" r="5"/><circle cx="137" cy="67" r="5"/></g>
+</svg>
