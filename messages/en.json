@@ -49,7 +49,7 @@
       "AC & WiFi"
     ],
     "room2_name": "One-bedroom apartment",
-    "room2_floor": "Floor 2 · Units 201–204",
+    "room2_floor": "Floor 2 · Units 202 and 203",
     "room2_desc": "Fully furnished 27 m² apartment with large glass doors to a balcony. Quiet, served by elevator.",
     "room2_tags": [
       "Private bathroom",
@@ -58,7 +58,7 @@
       "AC & WiFi"
     ],
     "room3_name": "Upper-floor one-bedroom",
-    "room3_floor": "Floors 3–4 · Units 301–304, 401 available",
+    "room3_floor": "Floors 3–4 · Currently unavailable",
     "room3_desc": "27 m² apartment higher up, bright and airy, looking over the Mỹ An neighbourhood.",
     "room3_tags": [
       "Private bathroom",
@@ -137,7 +137,7 @@
     ],
     "tier2_label": "One-bedroom",
     "tier2_floor": "Floor 2",
-    "tier2_units": "Units 201–204",
+    "tier2_units": "Units 202 and 203",
     "tier2_features": [
       "27 m², for 2 guests",
       "Private bathroom",
@@ -146,7 +146,7 @@
     ],
     "tier3_label": "Upper one-bedroom",
     "tier3_floor": "Floors 3–4",
-    "tier3_units": "Units 301–304, 401 (402–404 rented)",
+    "tier3_units": "Currently unavailable",
     "tier3_features": [
       "27 m², for 2 guests",
       "Private bathroom",
