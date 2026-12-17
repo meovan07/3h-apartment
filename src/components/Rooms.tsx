@@ -93,12 +93,14 @@ function RoomCard({
 
         {/* CTA */}
         <div className="mt-auto pt-2">
-          <button
-            onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-            className="flex items-center gap-2 bg-ink text-cream text-[11px] font-semibold tracking-wide px-6 py-3 rounded-lg hover:bg-gold transition-colors duration-300 w-full justify-center"
-          >
-            {t('book_now')} <ArrowRight size={12} />
-          </button>
+          {room.id !== 1 && (
+            <button
+              onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+              className="flex items-center gap-2 bg-ink text-cream text-[11px] font-semibold tracking-wide px-6 py-3 rounded-lg hover:bg-gold transition-colors duration-300 w-full justify-center"
+            >
+              {t('book_now')} <ArrowRight size={12} />
+            </button>
+          )}
         </div>
 
       </div>

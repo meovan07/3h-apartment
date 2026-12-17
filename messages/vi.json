@@ -40,7 +40,7 @@
     "guests_count": "{count} khách",
     "units": "Phòng",
     "room1_name": "Căn gia đình 2 phòng ngủ",
-    "room1_floor": "Tầng 1 · Căn 101",
+    "room1_floor": "Tầng 1 · Căn 101 · Đã có khách",
     "room1_desc": "Căn lớn nhất tòa nhà: 2 phòng ngủ, bếp và bàn ăn riêng, ngay cạnh garage. Phù hợp gia đình 3–4 người.",
     "room1_tags": [
       "2 phòng ngủ",
@@ -128,7 +128,7 @@
     "note": "Giá thuê theo tháng cho mỗi căn, đầy đủ nội thất · Điện 4.000 ₫/kWh · Nước 150.000 ₫/người/tháng · Phí dịch vụ 200.000 ₫/căn/tháng (gồm dọn phòng 1 lần/tuần) · Không nhận thú cưng",
     "tier1_label": "Căn gia đình",
     "tier1_floor": "Tầng 1",
-    "tier1_units": "Căn 101",
+    "tier1_units": "Căn 101 · Đã có khách",
     "tier1_features": [
       "2 phòng ngủ, cho 3–4 người",
       "Bếp & bàn ăn riêng",
@@ -189,7 +189,7 @@
     "error": "Có lỗi xảy ra. Vui lòng gọi điện hoặc nhắn tin trực tiếp cho chúng tôi.",
     "required": "*",
     "floor_none": "Không ưu tiên",
-    "floor_1": "Tầng 1 — Căn gia đình 2 phòng ngủ",
+    "floor_1": "Tầng 1 — Căn gia đình 2 phòng ngủ · Đã có khách",
     "floor_2": "Tầng 2 — Căn 1 phòng ngủ",
     "floor_3": "Tầng 3–4 — Căn 1 phòng ngủ",
     "avail_checking": "Đang kiểm tra phòng trống…",

@@ -166,7 +166,7 @@ export default function ContactForm() {
         <div className="relative">
           <select value={form.floor} onChange={set('floor')} className={`${inputClass} appearance-none pr-7 cursor-pointer`}>
             {floorOptions.map((o) => (
-              <option key={o} value={o}>{o}</option>
+              <option key={o} value={o} disabled={o === t('floor_1')}>{o}</option>
             ))}
           </select>
           <ChevronDown size={13} strokeWidth={1.25} className="absolute right-1 top-1/2 -translate-y-1/2 text-muted pointer-events-none" />
