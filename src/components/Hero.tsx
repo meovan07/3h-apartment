@@ -93,9 +93,10 @@ export default function Hero() {
           <div className="absolute inset-0 bg-gradient-to-t from-dark/70 via-dark/5 to-transparent pointer-events-none" />
 
           <Snowfall />
+          <ChristmasTrail />
 
           {/* Dot indicators */}
-          <div className="absolute bottom-11 md:bottom-14 left-0 right-0 flex justify-center gap-1.5 pointer-events-none">
+          <div className="absolute bottom-16 md:bottom-24 left-0 right-0 flex justify-center gap-1.5 pointer-events-none">
             {slides.map((_, i) => (
               <span
                 key={i}
@@ -107,15 +108,13 @@ export default function Hero() {
           </div>
 
           {/* Location label */}
-          <div className="absolute bottom-[66px] md:bottom-20 left-6 flex items-center gap-1.5 text-cream/60 pointer-events-none">
+          <div className="absolute bottom-[84px] md:bottom-[118px] left-6 flex items-center gap-1.5 text-cream/60 pointer-events-none">
             <MapPin size={11} strokeWidth={1.5} />
             <span className="text-[10px] tracking-[2px] uppercase font-medium">
               K63/1 Chế Lan Viên, Đà Nẵng
             </span>
           </div>
         </div>
-
-        <ChristmasTrail />
 
         {/* Right — editorial content */}
         <div className="flex flex-col justify-between bg-cream px-8 md:px-12 py-10 md:py-14">
