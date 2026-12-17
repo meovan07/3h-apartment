@@ -54,8 +54,10 @@ body {
   background-image: url('/christmas/accents.svg');
 }
 #amenities::before {
-  right: 5%;
-  width: clamp(132px, 15vw, 175px);
+  top: -6px;
+  right: max(10px, 1%);
+  width: clamp(174px, 18vw, 232px);
+  transform: rotate(-9deg);
   aspect-ratio: 186 / 80;
   background-image: url('/christmas/cocoa.svg');
 }
