@@ -1,5 +1,6 @@
 'use client'
 
+import { canBookTier } from '@/lib/booking'
 import Image from 'next/image'
 import { motion } from 'framer-motion'
 import { rooms } from '@/lib/data'
@@ -93,7 +94,7 @@ function RoomCard({
 
         {/* CTA */}
         <div className="mt-auto pt-2">
-          {room.id !== 1 && (
+          {canBookTier(room.id) && (
             <button
               onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
               className="flex items-center gap-2 bg-ink text-cream text-[11px] font-semibold tracking-wide px-6 py-3 rounded-lg hover:bg-gold transition-colors duration-300 w-full justify-center"
