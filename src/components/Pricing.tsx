@@ -86,18 +86,20 @@ export default function Pricing() {
                   ))}
                 </ul>
 
-                <button
-                  onClick={() =>
-                    document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })
-                  }
-                  className={`rounded-lg text-[11px] font-semibold tracking-wide px-6 py-3 transition-colors duration-300 ${
-                    tier.hot
-                      ? 'bg-gold text-cream hover:bg-ink'
-                      : 'border border-gold/40 text-gold bg-gold/5 hover:bg-gold hover:text-cream hover:border-gold'
-                  }`}
-                >
-                  {t('cta')}
-                </button>
+                {tier.id !== 1 && (
+                  <button
+                    onClick={() =>
+                      document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })
+                    }
+                    className={`rounded-lg text-[11px] font-semibold tracking-wide px-6 py-3 transition-colors duration-300 ${
+                      tier.hot
+                        ? 'bg-gold text-cream hover:bg-ink'
+                        : 'border border-gold/40 text-gold bg-gold/5 hover:bg-gold hover:text-cream hover:border-gold'
+                    }`}
+                  >
+                    {t('cta')}
+                  </button>
+                )}
               </motion.div>
             )
           })}
