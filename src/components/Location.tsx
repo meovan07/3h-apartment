@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion'
 import { MapPin, Phone, ExternalLink, Navigation, MessageCircle } from 'lucide-react'
-import { PHONES, WHATSAPP, FACEBOOK_URL, MAPS_URL, MAPS_EMBED_URL } from '@/lib/contact'
+import { PHONE, PHONE_E164, FACEBOOK_URL, MAPS_URL, MAPS_EMBED_URL } from '@/lib/contact'
 import { distances } from '@/lib/data'
 import { useTranslations } from 'next-intl'
 import ContactForm from './ContactForm'
@@ -121,24 +121,21 @@ export default function Location() {
             <div className="mb-8 border-b border-ink/10 pb-8">
               <h3 className="mb-5 font-serif text-2xl font-normal text-ink">{t('contact_title')}</h3>
               <div className="flex flex-col gap-3.5">
-                {PHONES.map((p) => (
-                  <a
-                    key={p}
-                    href={`tel:+84${p.replace(/\s/g, '').slice(1)}`}
-                    className="flex items-center gap-3 text-[13px] text-muted transition-colors hover:text-gold"
-                  >
-                    <Phone size={14} className="shrink-0 text-gold" />
-                    <span>{p} <span className="text-muted/60">· {t('phone_zalo')}</span></span>
-                  </a>
-                ))}
                 <a
-                  href={`https://wa.me/84${WHATSAPP.replace(/\s/g, '').slice(1)}`}
+                  href={`tel:${PHONE_E164}`}
+                  className="flex items-center gap-3 text-[13px] text-muted transition-colors hover:text-gold"
+                >
+                  <Phone size={14} className="shrink-0 text-gold" />
+                  <span>{PHONE} <span className="text-muted/60">· {t('phone_zalo')}</span></span>
+                </a>
+                <a
+                  href={`https://wa.me/${PHONE_E164.slice(1)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 text-[13px] text-muted transition-colors hover:text-gold"
                 >
                   <MessageCircle size={14} className="shrink-0 text-gold" />
-                  <span>{WHATSAPP} <span className="text-muted/60">· WhatsApp</span></span>
+                  <span>{PHONE} <span className="text-muted/60">· WhatsApp</span></span>
                 </a>
                 <a
                   href={FACEBOOK_URL}
