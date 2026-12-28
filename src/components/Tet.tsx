@@ -23,12 +23,12 @@ export function TetBanner() {
   return (
     <section className="tet-banner" aria-label={t('title')}>
       <div className="tet-greeting">
-        <p className="text-[10px] font-semibold uppercase tracking-[3px] text-bar-accent">
+        <p className="pl-[3px] text-[10px] font-semibold uppercase tracking-[3px] text-bar-accent">
           3H Apartment · Đà Nẵng
         </p>
-        <h2 className="mt-3 font-serif text-[34px] font-semibold leading-[1.15] text-on-bar md:text-[36px] lg:text-[54px]">
+        <h2 className="mt-3 font-serif text-[34px] font-semibold leading-[1.15] text-on-bar lg:text-[44px] xl:text-[54px]">
           {t('title')}
-          <span className="mt-1 block text-[24px] text-bar-accent md:text-[28px] lg:text-[36px]">
+          <span className="mt-1 block text-[24px] text-bar-accent lg:text-[30px] xl:text-[36px]">
             {t('year')}
           </span>
         </h2>

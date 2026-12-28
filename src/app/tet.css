@@ -97,23 +97,28 @@
 .tet-greeting {
   position: relative;
   z-index: 1;
-  width: calc(100% - 420px);
-  padding: 40px 24px 64px;
+  width: 100%;
+  padding: 48px 24px;
   text-align: center;
 }
-@media (max-width: 767px) {
+/* Smaller goat so the greeting stays centred on the page without touching it */
+@media (max-width: 1279px) {
+  .tet-banner::after {
+    height: 68%;
+  }
+}
+@media (max-width: 1023px) {
   .tet-banner {
     display: block;
     padding-bottom: 236px;
   }
   .tet-banner::before {
-    width: 42%;
+    width: min(42%, 260px);
   }
   .tet-banner::after {
     height: 250px;
   }
   .tet-greeting {
-    width: 100%;
     padding: 40px 24px 20px;
   }
 }
