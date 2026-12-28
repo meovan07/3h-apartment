@@ -10,6 +10,8 @@ import Pricing from '@/components/Pricing'
 import CityBanner from '@/components/CityBanner'
 import Location from '@/components/Location'
 import Footer from '@/components/Footer'
+import { TetBanner } from '@/components/Tet'
+import { season } from '@/lib/season'
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }))
@@ -27,6 +29,7 @@ export default async function Home({
     <main>
       <BookingProvider>
         <Hero />
+        {season === 'tet' && <TetBanner />}
         <Stats />
         <Rooms />
         <Gallery />

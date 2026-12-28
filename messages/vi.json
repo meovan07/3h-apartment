@@ -27,6 +27,11 @@
     "beach_label": "Biển",
     "per_month_short": "/tháng"
   },
+  "tet": {
+    "title": "Chúc mừng năm mới",
+    "year": "Xuân Đinh Mùi 2027",
+    "wish": "Kính chúc bạn và gia đình một năm mới sức khỏe, bình an và niềm vui."
+  },
   "stats": {
     "units_value": "Đầy đủ",
     "units_label": "Nội thất, dọn vào ở ngay",

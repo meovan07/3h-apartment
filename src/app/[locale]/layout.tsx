@@ -7,7 +7,9 @@ import { Analytics } from '@vercel/analytics/next'
 import { routing } from '@/i18n/routing'
 import Nav from '@/components/Nav'
 import JsonLd from '@/components/JsonLd'
+import { season } from '@/lib/season'
 import '../globals.css'
+import '../tet.css'
 
 const inter = Inter({
   subsets: ['latin', 'latin-ext', 'vietnamese'],
@@ -47,6 +49,7 @@ export async function generateMetadata({
 
   return {
     metadataBase: new URL(BASE),
+    icons: { icon: season === 'tet' ? '/tet/icon.svg' : '/icon.svg' },
     title: isVi
       ? '3H Apartment — Căn hộ studio gần biển Mỹ Khê, Đà Nẵng'
       : '3H Apartment — Studio Rentals Near My Khe Beach, Da Nang',
@@ -106,7 +109,11 @@ export default async function LocaleLayout({
   const messages = await getMessages()
 
   return (
-    <html lang={locale} className={`${inter.variable} ${jakarta.variable}`}>
+    <html
+      lang={locale}
+      data-season={season ?? undefined}
+      className={`${inter.variable} ${jakarta.variable}`}
+    >
       <body className="bg-cream font-sans antialiased">
         <JsonLd locale={locale} />
         <NextIntlClientProvider locale={locale} messages={messages}>

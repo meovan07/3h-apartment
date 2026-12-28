@@ -9,12 +9,18 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        ink:       '#09473c',
-        cream:     '#fff8e9',
-        muted:     '#38554b',
-        gold:      '#b32b22',
-        'gold-lt': '#f1e6d6',  // light sand tint
-        surface:   '#e2f0e7',
+        // Values live in src/app/globals.css so a season can override them
+        ink: 'rgb(var(--c-ink) / <alpha-value>)',
+        cream: 'rgb(var(--c-cream) / <alpha-value>)',
+        muted: 'rgb(var(--c-muted) / <alpha-value>)',
+        gold: 'rgb(var(--c-gold) / <alpha-value>)',
+        'gold-lt': 'rgb(var(--c-gold-lt) / <alpha-value>)',
+        surface: 'rgb(var(--c-surface) / <alpha-value>)',
+        bar: 'rgb(var(--c-bar) / <alpha-value>)',
+        'on-bar': 'rgb(var(--c-on-bar) / <alpha-value>)',
+        'bar-accent': 'rgb(var(--c-bar-accent) / <alpha-value>)',
+        'bar-cta': 'rgb(var(--c-bar-cta) / <alpha-value>)',
+        'on-bar-cta': 'rgb(var(--c-on-bar-cta) / <alpha-value>)',
         dark:      '#1b1512',  // deepest walnut
         highlight: '#eee296',  // warm yellow — optional contrast accent
       },
