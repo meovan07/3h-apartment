@@ -27,6 +27,11 @@
     "beach_label": "Beach",
     "per_month_short": "/mo"
   },
+  "tet": {
+    "title": "Happy New Year",
+    "year": "Lunar Year of the Goat 2027",
+    "wish": "Wishing you and your loved ones a year of health, peace and joy."
+  },
   "stats": {
     "units_value": "Fully",
     "units_label": "Furnished, move in ready",

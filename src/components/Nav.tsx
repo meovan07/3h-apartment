@@ -35,8 +35,8 @@ export default function Nav() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? 'bg-[#073f37]/95 backdrop-blur-md shadow-[0_1px_0_0_rgba(43,36,32,0.08)]'
-          : 'bg-[#073f37] backdrop-blur-sm'
+          ? 'bg-bar/95 backdrop-blur-md shadow-[0_1px_0_0_rgba(43,36,32,0.08)]'
+          : 'bg-bar backdrop-blur-sm'
       }`}
     >
       <div className="max-w-screen-2xl mx-auto px-6 md:px-12 h-16 flex items-center justify-between">
@@ -54,10 +54,10 @@ export default function Nav() {
             <button
               key={link.key}
               onClick={() => handleNav(link.key)}
-              className="text-[12px] font-medium text-cream hover:text-gold-lt transition-colors duration-200 relative group"
+              className="text-[12px] font-medium text-on-bar hover:text-bar-accent transition-colors duration-200 relative group"
             >
               {link.label}
-              <span className="absolute -bottom-0.5 left-0 w-0 h-px bg-gold group-hover:w-full transition-all duration-300" />
+              <span className="absolute -bottom-0.5 left-0 w-0 h-px bg-bar-accent group-hover:w-full transition-all duration-300" />
             </button>
           ))}
         </nav>
@@ -67,7 +67,7 @@ export default function Nav() {
           <LanguageSwitcher />
           <button
             onClick={() => handleNav('contact')}
-            className="bg-gold text-cream text-[11px] font-semibold tracking-wide px-5 py-2.5 rounded-lg hover:bg-ink transition-colors duration-300"
+            className="bg-bar-cta text-on-bar-cta text-[11px] font-semibold tracking-wide px-5 py-2.5 rounded-lg hover:bg-ink hover:text-cream transition-colors duration-300"
           >
             {t('book')}
           </button>
@@ -77,7 +77,7 @@ export default function Nav() {
         <div className="flex md:hidden items-center gap-2">
           <LanguageSwitcher />
           <button
-            className="text-cream p-1"
+            className="text-on-bar p-1"
             onClick={() => setOpen(!open)}
             aria-label="Toggle menu"
           >
